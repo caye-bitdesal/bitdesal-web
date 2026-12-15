@@ -15,6 +15,7 @@ export type PageSeoId =
 	| 'about'
 	| 'projects'
 	| 'projectKivra'
+	| 'projectWeelPlanner'
 	| 'projectMuixeranga'
 	| 'projectAmarteVitalFlow'
 	| 'projectRegalosKawaii'
@@ -276,6 +277,23 @@ const seoByPage: Record<PageSeoId, Record<Language, SeoEntry>> = {
 			title: 'Regalos Kawaii -tapaustutkimus: lahjakatalogi · Bitdesal',
 			description:
 				'Toimituksellinen sivusto regaloskawaii.es: yli 200 kawaii-tuotetta, taksonomiat ja EmDash-CMS. Staattinen Astro-julkaisu Cloudflare Pagesissa.',
+		},
+	},
+	projectWeelPlanner: {
+		es: {
+			title: 'Caso Weel Planner: calendario para TDAH en Android · Bitdesal',
+			description:
+				'Cómo llevamos a Android Weel Planner, el calendario que dibuja tu día en una esfera de 24 horas. Desarrollo y publicación en Google Play. Mira el caso.',
+		},
+		en: {
+			title: 'Weel Planner case study: ADHD calendar on Android · Bitdesal',
+			description:
+				'How we shipped Weel Planner on Google Play: 24-hour day dial, week and month views, calendar rings and Google Calendar sync — version 1 for Executive Functioning Oy.',
+		},
+		fi: {
+			title: 'Weel Planner -case: ADHD-kalenteri Androidilla · Bitdesal',
+			description:
+				'Miten toimitimme Weel Plannerin Google Playhin: 24 tunnin kellotaulu, viikko- ja kuukausinäkymät, kalenterirenkaat ja Google Calendar — versio 1 Executive Functioning Oy:lle.',
 		},
 	},
 	projectKivra: {

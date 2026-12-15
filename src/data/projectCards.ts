@@ -17,6 +17,18 @@ export type ProjectCard = {
 /** Public project listings (Yössä stays in Caye's trajectory only). */
 export const projectCards: ProjectCard[] = [
 	{
+		slug: 'weel-planner',
+		line: 'software',
+		platform: 'android',
+		iconSrc: '/projects/weel-planner/weel-planner-app-icon.png',
+		iconAlt: 'Weel Planner app icon',
+		nameKey: 'projects.weelPlanner.name',
+		tagKey: 'projects.weelPlanner.tag',
+		updatedKey: 'projects.weelPlanner.updated',
+		descriptionKey: 'projects.weelPlanner.description',
+		href: '/projects/weel-planner',
+	},
+	{
 		slug: 'amartevitalflow',
 		line: 'software',
 		platform: 'web',

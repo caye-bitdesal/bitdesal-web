@@ -706,6 +706,13 @@ export const translations: Record<Language, any> = {
 				description:
 					'App de correo digital usada por cientos de miles de personas en Finlandia para recibir facturas, cartas, entradas y documentos oficiales de forma segura.',
 			},
+			weelPlanner: {
+				name: 'Weel Planner',
+				tag: 'Android · Calendario',
+				updated: '2026',
+				description:
+					'App de calendario que transforma la agenda diaria en una imagen clara y unificada, con una intuitiva esfera analógica de 24 horas que ofrece una visión completa del tiempo. Es especialmente útil para personas con TDAH, discalculia o dificultad para percibir el tiempo; incluso si eres neurotípico, Weel Planner ofrece una forma visual y novedosa de gestionar el tiempo de forma efectiva.',
+			},
 			amarteVitalFlow: {
 				name: "Am'Arte Vital Flow",
 				tag: 'Web · Bienestar',
@@ -825,6 +832,100 @@ export const translations: Record<Language, any> = {
 					button: 'Agenda 30 min gratis',
 				},
 				copyright: '© 2026 Bitdesal. Todos los derechos reservados.',
+			},
+			weelPlannerDetail: {
+				back: 'Volver a casos y precios',
+				tag: 'APLICACIÓN MÓVIL',
+				title: 'Weel Planner',
+				titleAccent: 'Calendario para personas con TDAH',
+				heroDescription:
+					'Weel Planner dibuja tu día entero en una esfera de 24 horas, como un reloj. Cada evento ocupa el trozo que le toca según lo que dura, una aguja marca la hora y en el centro ves cuánto falta para lo siguiente. Está pensada para personas con TDAH, discalculia o dificultad para percibir el tiempo, pero le sirve a cualquiera que prefiera ver las horas a calcularlas.',
+				androidConsultingBefore: 'La versión de Android la hicimos nosotros. Si necesitas algo parecido, mira nuestro servicio de ',
+				androidConsultingAfter: ' y cuéntanos tu caso.',
+				website: 'Visitar weelplanner.app',
+				playStore: 'Ver en Google Play',
+				case: {
+					challenge: 'El reto',
+					role: 'El papel de Bitdesal',
+					result: 'El resultado',
+					challengeText:
+						'Weel ya existía en iPhone y faltaba la app de Android. La primera versión tenía que incluir la esfera de 24 horas, las vistas de semana y mes, los dos anillos y los calendarios de Google del teléfono, y entenderse tan bien como la original.',
+					roleText:
+						'Desarrollamos la app para Executive Functioning Oy, la empresa finlandesa que está detrás de Weel. Nos encargamos de la arquitectura, de conectarla con los calendarios del teléfono y de publicarla en Google Play.',
+					resultText:
+						'La app está en Google Play desde noviembre de 2026, en inglés, alemán y español. Tiene vistas de día, semana y mes, los dos anillos de calendario y ajustes de tema y formato de hora.',
+				},
+				metrics: {
+					hours: '24 h',
+					hoursLabel: 'El día completo en una esfera',
+					rating: '4,4★',
+					ratingLabel: 'Nota de la app de iPhone (App Store, EE. UU.)',
+					languages: '3',
+					languagesLabel: 'Idiomas: inglés, alemán y español',
+					launch: '2026',
+					launchLabel: 'Lanzamiento en Google Play',
+				},
+				screensTitle: 'Pantallas de la app',
+				screens: {
+					day: 'Vista del día',
+					week: 'Vista de la semana',
+					month: 'Vista del mes',
+					timezone: 'Zonas horarias',
+					event: 'Nuevo evento',
+				},
+				featuresTitle: 'Qué incluye',
+				features: {
+					dial: {
+						title: 'Esfera de 24 horas',
+						description:
+							'Todo el día en un círculo, con cada evento de su color. La app te dice cuánto queda para el siguiente, sin que tengas que hacer cuentas.',
+					},
+					rings: {
+						title: 'Dos anillos de calendario',
+						description:
+							'Tus calendarios van en el anillo de fuera y los de otras personas, en el de dentro. Puedes ocultar los que no necesites.',
+					},
+					views: {
+						title: 'Semana y mes',
+						description:
+							'Cada día es una esfera pequeña, con la lista de eventos debajo. Aunque veas el mes entero, cada evento sigue ocupando lo que dura.',
+					},
+					calendars: {
+						title: 'Tus calendarios de Google',
+						description:
+							'Usa los calendarios que ya tienes en el teléfono. No hay que pasar eventos de un sitio a otro.',
+					},
+					customize: {
+						title: 'A tu manera',
+						description:
+							'Eliges el formato de hora, el modo claro u oscuro y qué hora va arriba en la esfera. También puedes añadir a cada evento lo que tardas en llegar.',
+					},
+					privacy: {
+						title: 'Sin crear cuenta',
+						description:
+							'Tus eventos se quedan en el teléfono y en tu servicio de calendario. Weel no guarda tu agenda.',
+					},
+				},
+				playSection: {
+					title: 'Publicada en Google Play',
+					description:
+						'Es la primera versión para Android y, de momento, tiene menos funciones que la de iPhone. Van llegando más con cada actualización. La descarga es gratuita. Weel Pro añade más calendarios y eventos recurrentes, con 7 días de prueba.',
+					categoryLabel: 'Categoría',
+					category: 'Productividad',
+					updatedLabel: 'Publicada',
+					updated: 'Noviembre de 2026',
+					companyLabel: 'Empresa',
+					company: 'Executive Functioning Oy',
+					countryLabel: 'País',
+					country: 'Finlandia',
+				},
+				cta: {
+					title: '¿Hablamos de tu proyecto?',
+					subtitle:
+						'Si quieres llevar tu app a Android o mejorar la que ya tienes, cuéntanoslo en una llamada de 30 minutos y te decimos si podemos ayudarte.',
+					button: 'Reserva 30 minutos gratis',
+				},
+				copyright: 'Weel Planner es una marca de Executive Functioning Oy. © 2026 Bitdesal.',
 			},
 			regalosKawaiiDetail: {
 				back: 'Volver a casos y precios',
@@ -2006,6 +2107,13 @@ export const translations: Record<Language, any> = {
 				description:
 					'Digital mail app used by hundreds of thousands of people in Finland to receive invoices, letters, tickets and official documents securely.',
 			},
+			weelPlanner: {
+				name: 'Weel Planner',
+				tag: 'Android · Calendar',
+				updated: '2026',
+				description:
+					'A calendar app that turns your daily schedule into one clear picture, with an intuitive 24-hour analog dial that shows your whole day at once. Especially helpful for ADHD, dyscalculia or time blindness — and a fresh visual way to manage time even if you are neurotypical.',
+			},
 			amarteVitalFlow: {
 				name: "Am'Arte Vital Flow",
 				tag: 'Web · Wellness',
@@ -2124,6 +2232,98 @@ export const translations: Record<Language, any> = {
 					button: 'Work with us',
 				},
 				copyright: '© 2026 Bitdesal. All rights reserved.',
+			},
+			weelPlannerDetail: {
+				back: 'Back to work & pricing',
+				tag: 'MOBILE APPLICATION',
+				title: 'Weel Planner',
+				titleAccent: 'ADHD calendar',
+				heroDescription:
+					'Weel Planner shows your entire day on a 24-hour dial instead of a scrollable grid. Each event takes its real share of the circle, a hand marks now, and the centre counts down to what’s next — built for ADHD, time blindness and dyscalculia, and useful for anyone who wants time at a glance.',
+				website: 'Visit weelplanner.app',
+				playStore: 'View on Google Play',
+				case: {
+					challenge: 'The challenge',
+					role: 'Bitdesal’s role',
+					result: 'The outcome',
+					challengeText:
+						'Ship Weel on Android as version 1 on Google Play — 24-hour dial, week and month views, two calendar rings and on-device Google calendars — with the same proportional-time clarity as the iPhone app.',
+					roleText:
+						'Bitdesal built and released Android version 1 of Weel Planner for Executive Functioning Oy: app engineering, device calendar integration and Play Store launch.',
+					resultText:
+						'Weel Planner on Google Play from November 2026: day, week and month dials, inner and outer rings, theme and format options, and English, German and Spanish on Android.',
+				},
+				metrics: {
+					hours: '24 h',
+					hoursLabel: 'Full day on one dial',
+					rating: '4.4★',
+					ratingLabel: 'US App Store rating',
+					languages: '3',
+					languagesLabel: 'Languages on Android',
+					launch: '2026',
+					launchLabel: 'Google Play launch',
+				},
+				screensTitle: 'App screens',
+				screens: {
+					day: 'Day view',
+					week: 'Week view',
+					month: 'Month view',
+					timezone: 'Time zones',
+					event: 'New event',
+				},
+				featuresTitle: 'What’s included',
+				features: {
+					dial: {
+						title: '24-hour dial',
+						description:
+							'Your whole day in one circle: colour-coded events, a now hand and time until the next item — without mental arithmetic.',
+					},
+					rings: {
+						title: 'Two calendar rings',
+						description:
+							'Your calendars on the outer ring, other people’s on the inner ring — hide what you do not need.',
+					},
+					views: {
+						title: 'Week and month',
+						description:
+							'Each day as a small dial with events listed underneath — zoom out without losing proportional time.',
+					},
+					calendars: {
+						title: 'Your Google calendars',
+						description:
+							'Shows calendars already on the phone; nothing to migrate and no extra Weel account.',
+					},
+					customize: {
+						title: 'Make it yours',
+						description:
+							'Time format, light or dark mode, dial orientation and travel time — tuned to how you read time.',
+					},
+					privacy: {
+						title: 'No Weel account',
+						description:
+							'Events stay on your device and with your calendar provider; Weel does not store your schedule.',
+					},
+				},
+				playSection: {
+					title: 'On Google Play',
+					description:
+						'Android version 1 has fewer features than iPhone for now, with more arriving each release. Free to download; Weel Pro adds calendars and recurring events with a 7-day trial.',
+					categoryLabel: 'Category',
+					category: 'Productivity',
+					updatedLabel: 'Released',
+					updated: 'Nov 2026',
+					companyLabel: 'Company',
+					company: 'Executive Functioning Oy',
+					countryLabel: 'Country',
+					country: 'Finland',
+				},
+				cta: {
+					title: 'Shall we talk about your project?',
+					subtitle:
+						'If you are shipping Android with calendars, permissions and demanding UX, tell us in a 30-minute call and we’ll see if it fits.',
+					button: 'Book 30 min free',
+				},
+				copyright: 'Weel Planner is a trademark of Executive Functioning Oy. © 2026 Bitdesal.',
 			},
 			regalosKawaiiDetail: {
 				back: 'Back to work & pricing',
@@ -3408,6 +3608,13 @@ export const translations: Record<Language, any> = {
 				description:
 					'Digitaalinen postisovellus, jota satojatuhannet suomalaiset käyttävät laskujen, kirjeiden, lippujen ja virallisten asiakirjojen turvalliseen vastaanottamiseen.',
 			},
+			weelPlanner: {
+				name: 'Weel Planner',
+				tag: 'Android · Kalenteri',
+				updated: '2026',
+				description:
+					'Kalenterisovellus, joka muuttaa päiväohjelman yhdeksi selkeäksi kuvaksi: intuitiivinen 24 tunnin analoginen taulu näyttää koko päivän kerralla. Erityisen hyödyllinen ADHD:lle, dyskalkulialle ja aikasokeudelle — ja tuore visuaalinen tapa hallita aikaa myös neurotyypillisille.',
+			},
 			amarteVitalFlow: {
 				name: "Am'Arte Vital Flow",
 				tag: 'Web · Hyvinvointi',
@@ -3526,6 +3733,98 @@ export const translations: Record<Language, any> = {
 					button: 'Tee yhteistyötä kanssamme',
 				},
 				copyright: '© 2026 Bitdesal. Kaikki oikeudet pidätetään.',
+			},
+			weelPlannerDetail: {
+				back: 'Takaisin referensseihin ja hintoihin',
+				tag: 'MOBIILISOVELLUS',
+				title: 'Weel Planner',
+				titleAccent: 'ADHD-kalenteri',
+				heroDescription:
+					'Weel Planner näyttää koko päivän 24 tunnin taululla ruudukon sijaan. Jokainen tapahtuma vie oikean osuutensa ympyrästä, viisari kertoo nyt-hetken ja keskellä lasketaan aikaa seuraavaan — tehty ADHD:lle, aikasokeudelle ja dyskalkulialle, hyödyllinen kaikille, jotka haluavat nähdä ajan yhdellä silmäyksellä.',
+				website: 'Vieraile weelplanner.app',
+				playStore: 'Näytä Google Playssa',
+				case: {
+					challenge: 'Haaste',
+					role: 'Bitdesalin rooli',
+					result: 'Tulos',
+					challengeText:
+						'Toimittaa Weel Androidille versiona 1 Google Playhin — 24 h taulu, viikko- ja kuukausinäkymät, kaksi kalenterirengasta ja puhelimen Google-kalenterit — sama suhteellisen ajan selkeys kuin iPhone-sovelluksessa.',
+					roleText:
+						'Bitdesal kehitti ja julkaisi Weel Plannerin Android-version 1 Executive Functioning Oy:lle: sovellusarkkitehtuuri, laitekalenterien integraatio ja Play Store -julkaisu.',
+					resultText:
+						'Weel Planner Google Playssa marraskuusta 2026: päivä-, viikko- ja kuukausinäkymät, sisä- ja ulkorengas, teema- ja muotoasetukset sekä englanti, saksa ja espanja Androidilla.',
+				},
+				metrics: {
+					hours: '24 h',
+					hoursLabel: 'Koko päivä yhdellä taululla',
+					rating: '4,4★',
+					ratingLabel: 'App Store -arvio (USA)',
+					languages: '3',
+					languagesLabel: 'Kieltä Androidilla',
+					launch: '2026',
+					launchLabel: 'Julkaisu Google Playssa',
+				},
+				screensTitle: 'Sovelluksen näytöt',
+				screens: {
+					day: 'Päivänäkymä',
+					week: 'Viikkonäkymä',
+					month: 'Kuukausinäkymä',
+					timezone: 'Aikavyöhykkeet',
+					event: 'Uusi tapahtuma',
+				},
+				featuresTitle: 'Mitä sisältää',
+				features: {
+					dial: {
+						title: '24 tunnin taulu',
+						description:
+							'Koko päivä yhdessä ympyrässä: värikoodatut tapahtumat, nyt-viisari ja aika seuraavaan ilman päässälaskua.',
+					},
+					rings: {
+						title: 'Kaksi kalenterirengasta',
+						description:
+							'Omat kalenterit ulommassa renkaassa, muiden sisimmässä — piilota mitä et tarvitse.',
+					},
+					views: {
+						title: 'Viikko ja kuukausi',
+						description:
+							'Jokainen päivä pienenä tauluna ja tapahtumalista alla — loitonna kuvaa säilyttäen suhteellinen aika.',
+					},
+					calendars: {
+						title: 'Google-kalenterisi',
+						description:
+							'Näyttää puhelimessa jo olevat kalenterit; ei siirtoa eikä erillistä Weel-tiliä.',
+					},
+					customize: {
+						title: 'Säädä itsellesi',
+						description:
+							'Aikamuoto, vaalea tai tumma teema, taulun suunta ja matka-aika — miten sinä luet aikaa.',
+					},
+					privacy: {
+						title: 'Ei Weel-tiliä',
+						description:
+							'Tapahtumat pysyvät laitteella ja kalenteripalvelussasi; Weel ei tallenna ohjelmaasi.',
+					},
+				},
+				playSection: {
+					title: 'Google Playssa',
+					description:
+						'Android-version 1:ssä on toistaiseksi vähemmän toimintoja kuin iPhonessa; lisää tulee julkaisuittain. Ilmainen lataus; Weel Pro laajentaa kalentereita ja toistuvia tapahtumia 7 päivän kokeilulla.',
+					categoryLabel: 'Kategoria',
+					category: 'Tuottavuus',
+					updatedLabel: 'Julkaistu',
+					updated: 'marras 2026',
+					companyLabel: 'Yritys',
+					company: 'Executive Functioning Oy',
+					countryLabel: 'Maa',
+					country: 'Suomi',
+				},
+				cta: {
+					title: 'Puhutaanko projektistasi?',
+					subtitle:
+						'Jos viimeistelet Androidia kalentereilla, käyttöoikeuksilla ja vaativalla UX:llä, kerro 30 minuutissa ja katsotaan sopiiko yhteistyö.',
+					button: 'Varaa 30 min ilmaiseksi',
+				},
+				copyright: 'Weel Planner on Executive Functioning Oy:n tuotemerkki. © 2026 Bitdesal.',
 			},
 			regalosKawaiiDetail: {
 				back: 'Takaisin referensseihin ja hintoihin',

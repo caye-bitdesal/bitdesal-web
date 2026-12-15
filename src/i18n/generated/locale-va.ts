@@ -1375,6 +1375,12 @@ export const localeVa = {
       "updated": "2026",
       "description": "App de correu digital usada per centenars de milers de persones a Finlàndia per a rebre factures, cartes, entrades i documents oficials de manera segura."
     },
+    "weelPlanner": {
+      "name": "Weel Planner",
+      "tag": "Android · Calendari",
+      "updated": "2026",
+      "description": "App de calendari que transforma l'agenda diària en una imatge clara i unificada, amb una esfera analògica intuïtiva de 24 hores que ofereix una visió completa del temps. És especialment útil per a persones amb TDAH, discalcúlia o dificultat per a percebre el temps; fins i tot si ets neurotípic, Weel Planner ofereix una forma visual i nova de gestionar el temps de manera efectiva."
+    },
     "amarteVitalFlow": {
       "name": "Am'Art Vital Flow",
       "tag": "Web · Benestar",
@@ -1484,6 +1490,88 @@ export const localeVa = {
         "button": "Agenda 30 min gratis"
       },
       "copyright": "© 2026 Bitdesal. Tots els drets reservats."
+    },
+    "weelPlannerDetail": {
+      "back": "Tornar a casos i preus",
+      "tag": "APLICACIÓ MÒBIL",
+      "title": "Weel Planner",
+      "titleAccent": "Calendari per a ADHD",
+      "heroDescription": "Weel Planner mostra el dia sencer en un dial de 24 hores en lloc d'una quadrícula que cal desplaçar. Cada esdeveniment ocupa la seua proporció real, una agulla marca el moment actual i el centre indica quant falta per al següent — pensat per a TDAH, ceguesa temporal i discalcúlia, i útil per a qui vulga veure el temps d'un cop d'ull.",
+      "androidConsultingBefore": "Aqueix mateix enfocament en apps Android en producció és el que oferim en",
+      "androidConsultingAfter": "per al teu equip.",
+      "website": "Visitar weelplanner.app",
+      "playStore": "Veure en Google Play",
+      "case": {
+        "challenge": "El repte",
+        "role": "El paper de Bitdesal",
+        "result": "El resultat",
+        "challengeText": "Portar a Android l'experiència Weel — dial de 24 hores, vistes de setmana i mes, dos anells de calendari i els Google Calendar del telèfon — com a versió 1 en Google Play, amb la mateixa claredat visual que l'app d'iPhone.",
+        "roleText": "Bitdesal va desenvolupar i publicar la versió 1 de Weel Planner per a Android per a Executive Functioning Oy: arquitectura d'app, integració amb calendaris del dispositiu i eixida a Play Store.",
+        "resultText": "Weel Planner disponible en Google Play des de novembre de 2026: dial del dia, setmana i mes, anells interior i exterior, ajustos de format i tema, i suport en anglés, alemany i espanyol en Android."
+      },
+      "metrics": {
+        "hours": "24 h",
+        "hoursLabel": "Dia complet en un dial",
+        "rating": "4,4★",
+        "ratingLabel": "Valoració en App Store (EUA)",
+        "languages": "3",
+        "languagesLabel": "Idiomes en Android",
+        "launch": "2026",
+        "launchLabel": "Llançament en Google Play"
+      },
+      "screensTitle": "Pantalles de l'app",
+      "screens": {
+        "day": "Vista del dia",
+        "week": "Vista de la setmana",
+        "month": "Vista del mes",
+        "timezone": "Zones horàries",
+        "event": "Nou esdeveniment"
+      },
+      "featuresTitle": "Què inclou",
+      "features": {
+        "dial": {
+          "title": "Dial de 24 hores",
+          "description": "Tot el dia en un cercle: esdeveniments en color, agulla del ara i compte enrere fins al següent sense fer comptes."
+        },
+        "rings": {
+          "title": "Dos anells de calendari",
+          "description": "Calendaris propis en l'anell exterior i d'altres persones en l'interior; activa només els que necessites veure."
+        },
+        "views": {
+          "title": "Setmana i mes",
+          "description": "Cada dia com un mini dial amb la llista d'esdeveniments a sota — allunya el zoom sense perdre la idea de temps proporcional."
+        },
+        "calendars": {
+          "title": "Els teus Google Calendar",
+          "description": "Llig els calendaris ja configurats en el telèfon; no cal migrar esdeveniments ni crear un altre compte."
+        },
+        "customize": {
+          "title": "A la teua manera",
+          "description": "Format d'hora, mode clar o fosc, què va a dalt del dial i temps de desplaçament — segons com proceses el temps."
+        },
+        "privacy": {
+          "title": "Sense compte en Weel",
+          "description": "Els esdeveniments continuen en el teu dispositiu i en el servei de calendari que uses; Weel no emmagatzema la teua agenda."
+        }
+      },
+      "playSection": {
+        "title": "Publicada en Google Play",
+        "description": "Versió 1 per a Android: menys funcions que en iPhone de moment, amb millores en cada release. Gratis per a descarregar; Weel Pro amplia calendaris i esdeveniments recurrents amb prova de 7 dies.",
+        "categoryLabel": "Categoria",
+        "category": "Productivitat",
+        "updatedLabel": "Publicada",
+        "updated": "novembre 2026",
+        "companyLabel": "Empresa",
+        "company": "Executive Functioning Oy",
+        "countryLabel": "País",
+        "country": "Finlàndia"
+      },
+      "cta": {
+        "title": "Parlem del teu projecte?",
+        "subtitle": "Si tens una app Android o un producte amb calendaris, permisos i UX exigent, explica'ns-ho en 30 minuts i veiem si encaixa.",
+        "button": "Agenda 30 min gratis"
+      },
+      "copyright": "Weel Planner és una marca d'Executive Functioning Oy. © 2026 Bitdesal."
     },
     "regalosKawaiiDetail": {
       "back": "Tornar a casos i preus",

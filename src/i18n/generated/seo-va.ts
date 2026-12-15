@@ -52,6 +52,10 @@ export const seoVaByPage = {
     "title": "Cas Kivra: app Android de correu digital a Finlàndia · Bitdesal",
     "description": "Com liderem durant 7 anys l'app Android de Kivra Finlàndia: més de 100.000 descàrregues, 4,3★ i 99,9% de sessions sense fallades."
   },
+  "projectWeelPlanner": {
+    "title": "Cas Weel Planner: calendari ADHD en Android · Bitdesal",
+    "description": "Com vam portar Weel Planner a Google Play: dial de 24 hores, vistes de setmana i mes, anells de calendari i Google Calendar — versió 1 per a Executive Functioning Oy."
+  },
   "projectMuixeranga": {
     "title": "Cas Muixeranga d'Elx: web cultural · Bitdesal",
     "description": "Web trilingüe amb Astro i Firebase: la colla més meridional del País Valencià, auditoria de 32 millores i evolució cap a Tabala."

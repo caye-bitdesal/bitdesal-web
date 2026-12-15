@@ -213,6 +213,7 @@ async function main() {
 			'about',
 			'projects',
 			'projectKivra',
+			'projectWeelPlanner',
 			'projectMuixeranga',
 			'projectAmarteVitalFlow',
 			'projectRegalosKawaii',

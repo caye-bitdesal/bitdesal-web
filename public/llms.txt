@@ -25,6 +25,7 @@ Respuestas rápidas:
 
 - [Inicio](https://bitdesal.com/): qué hacemos y cómo trabajamos.
 - [Casos y precios](https://bitdesal.com/casos-y-precios/): proyectos y tarifas públicas.
+- [Caso Weel Planner](https://bitdesal.com/projects/weel-planner/): calendario para TDAH con dial de 24 horas; Bitdesal desarrolló la versión 1 en Google Play para Executive Functioning Oy.
 - [Caso Kivra](https://bitdesal.com/projects/kivra/): app Android de correo digital en Finlandia, más de 100.000 descargas y 99,9 % de sesiones sin fallos.
 - [Nosotros](https://bitdesal.com/nosotros/): equipo y forma de trabajar.
 - [Caye Ruiz](https://bitdesal.com/caye/): fundador.

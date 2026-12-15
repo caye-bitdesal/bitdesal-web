@@ -1,0 +1,461 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { BOOKING_URL } from '../../data/siteConstants';
+import { sitePath } from '../../data/siteNav';
+import { useI18n } from '../../i18n/useI18n';
+
+const { lang, t } = useI18n(Astro);
+
+const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.executivefunctioning.weel.app';
+const websiteUrl = 'https://www.weelplanner.app/';
+
+const heroPhones = [
+	{ src: '/projects/weel-planner/screen-day.png', alt: 'Weel Planner day dial on Android' },
+	{ src: '/projects/weel-planner/screen-week.png', alt: 'Weel Planner week view on Android' },
+	{ src: '/projects/weel-planner/screen-month.png', alt: 'Weel Planner month view on Android' },
+];
+
+const carouselScreens = [
+	{ src: '/projects/weel-planner/screen-day.png', key: 'projects.weelPlannerDetail.screens.day', label: 'Day' },
+	{ src: '/projects/weel-planner/screen-week.png', key: 'projects.weelPlannerDetail.screens.week', label: 'Week' },
+	{ src: '/projects/weel-planner/screen-month.png', key: 'projects.weelPlannerDetail.screens.month', label: 'Month' },
+	{ src: '/projects/weel-planner/screen-timezone.png', key: 'projects.weelPlannerDetail.screens.timezone', label: 'Time zones' },
+	{ src: '/projects/weel-planner/screen-event.png', key: 'projects.weelPlannerDetail.screens.event', label: 'New event' },
+];
+
+const features = [
+	{ icon: 'star', titleKey: 'projects.weelPlannerDetail.features.dial.title', descKey: 'projects.weelPlannerDetail.features.dial.description' },
+	{ icon: 'users', titleKey: 'projects.weelPlannerDetail.features.rings.title', descKey: 'projects.weelPlannerDetail.features.rings.description' },
+	{ icon: 'map', titleKey: 'projects.weelPlannerDetail.features.views.title', descKey: 'projects.weelPlannerDetail.features.views.description' },
+	{ icon: 'document', titleKey: 'projects.weelPlannerDetail.features.calendars.title', descKey: 'projects.weelPlannerDetail.features.calendars.description' },
+	{ icon: 'folder', titleKey: 'projects.weelPlannerDetail.features.customize.title', descKey: 'projects.weelPlannerDetail.features.customize.description' },
+	{ icon: 'bell', titleKey: 'projects.weelPlannerDetail.features.privacy.title', descKey: 'projects.weelPlannerDetail.features.privacy.description' },
+];
+
+const playDetails = [
+	{ labelKey: 'projects.weelPlannerDetail.playSection.categoryLabel', valueKey: 'projects.weelPlannerDetail.playSection.category' },
+	{ labelKey: 'projects.weelPlannerDetail.playSection.updatedLabel', valueKey: 'projects.weelPlannerDetail.playSection.updated' },
+	{ labelKey: 'projects.weelPlannerDetail.playSection.companyLabel', valueKey: 'projects.weelPlannerDetail.playSection.company' },
+	{ labelKey: 'projects.weelPlannerDetail.playSection.countryLabel', valueKey: 'projects.weelPlannerDetail.playSection.country' },
+];
+---
+
+<Layout seo="projectWeelPlanner">
+	<div class="weel-planner-case bg-[#0a0a0a] text-white">
+		<section class="relative overflow-hidden pt-8 pb-16 md:pb-24">
+			<div
+				class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(235,203,139,0.18),transparent)]"
+				aria-hidden="true"
+			>
+			</div>
+
+			<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<a
+					href={`${sitePath('/casos-y-precios', lang)}#casos`}
+					class="inline-flex items-center gap-2 text-white/70 hover:text-[#ebcb8b] transition-colors mb-10 text-sm"
+				>
+					<span aria-hidden="true">←</span>
+					<span>{t('projects.weelPlannerDetail.back')}</span>
+				</a>
+
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+					<div>
+						<p class="inline-block text-xs font-semibold tracking-widest text-[#ebcb8b] border border-[#ebcb8b]/40 rounded-full px-3 py-1 mb-6">
+							{t('projects.weelPlannerDetail.tag')}
+						</p>
+						<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+							<span>{t('projects.weelPlannerDetail.title')}</span>
+							<span class="block text-[#ebcb8b]">{t('projects.weelPlannerDetail.titleAccent')}</span>
+						</h1>
+						<p class:list={['text-lg text-white/70 leading-relaxed max-w-xl', lang === 'es' ? 'mb-4' : 'mb-8']}>
+							{t('projects.weelPlannerDetail.heroDescription')}
+						</p>
+						{
+							lang === 'es' && (
+								<p class="text-base text-white/65 leading-relaxed mb-8 max-w-xl">
+									{t('projects.weelPlannerDetail.androidConsultingBefore')}
+									<a href="/consultoria-android/" class="text-[#ebcb8b] font-medium hover:underline">
+										desarrollo de apps Android
+									</a>
+									{t('projects.weelPlannerDetail.androidConsultingAfter')}
+								</p>
+							)
+						}
+						<div class="flex flex-wrap gap-4">
+							<a
+								href={websiteUrl}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="inline-flex items-center gap-2 border border-white/30 text-white px-6 py-3 rounded-full hover:border-[#ebcb8b] hover:text-[#ebcb8b] transition-colors"
+							>
+								<span>{t('projects.weelPlannerDetail.website')}</span>
+								<span aria-hidden="true">↗</span>
+							</a>
+							<a
+								href={playStoreUrl}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="inline-flex items-center gap-2 bg-white text-[#0a0a0a] px-6 py-3 rounded-full hover:bg-white/90 transition-colors font-medium"
+							>
+								<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+									<path
+										d="M3.609 1.814L13.792 12 3.61 22.186a1.004 1.004 0 0 1-.569-.306 1.01 1.01 0 0 1-.218-.671V2.977c0-.25.078-.49.218-.671a1.004 1.004 0 0 1 .569-.306zm10.89 10.893l2.303 2.303-10.937 6.333a1.01 1.01 0 0 1-.445-.105l8.079-8.53zm3.686-1.28l2.868 1.657c.448.26.448.89 0 1.15l-2.868 1.657-2.514-2.514 2.514-1.95zM5.864 2.658L16.8 9.99l-2.303 2.303L5.864 2.658z"
+									></path>
+								</svg>
+								<span>{t('projects.weelPlannerDetail.playStore')}</span>
+							</a>
+						</div>
+					</div>
+
+					<div class="flex justify-center items-end gap-3 md:gap-4 min-h-[280px] md:min-h-[360px]">
+						{
+							heroPhones.map((phone, i) => (
+								<div
+									class:list={[
+										'relative shrink-0 w-[28%] max-w-[140px] md:max-w-[180px] transition-transform',
+										i === 0 && '-rotate-6 translate-y-4',
+										i === 1 && 'z-10 scale-105',
+										i === 2 && 'rotate-6 translate-y-4',
+									]}
+								>
+									<img
+										src={phone.src}
+										alt={phone.alt}
+										class="w-full rounded-[1.75rem] shadow-2xl shadow-black/60 ring-1 ring-white/10"
+										loading={i === 1 ? 'eager' : 'lazy'}
+										decoding="async"
+									/>
+								</div>
+							))
+						}
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="border-y border-white/10 py-12 md:py-16">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+					<div>
+						<p class="text-3xl md:text-4xl font-bold text-[#ebcb8b] mb-1">{t('projects.weelPlannerDetail.metrics.hours')}</p>
+						<p class="text-sm text-white/60">{t('projects.weelPlannerDetail.metrics.hoursLabel')}</p>
+					</div>
+					<div>
+						<p class="text-3xl md:text-4xl font-bold text-[#ebcb8b] mb-1">{t('projects.weelPlannerDetail.metrics.rating')}</p>
+						<p class="text-sm text-white/60">{t('projects.weelPlannerDetail.metrics.ratingLabel')}</p>
+					</div>
+					<div>
+						<p class="text-3xl md:text-4xl font-bold text-[#ebcb8b] mb-1">{t('projects.weelPlannerDetail.metrics.languages')}</p>
+						<p class="text-sm text-white/60">{t('projects.weelPlannerDetail.metrics.languagesLabel')}</p>
+					</div>
+					<div>
+						<p class="text-3xl md:text-4xl font-bold text-[#ebcb8b] mb-1">{t('projects.weelPlannerDetail.metrics.launch')}</p>
+						<p class="text-sm text-white/60">{t('projects.weelPlannerDetail.metrics.launchLabel')}</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-16 md:py-20 border-b border-white/10">
+			<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+				<div>
+					<h2 class="text-xl font-semibold text-[#ebcb8b] mb-3">{t('projects.weelPlannerDetail.case.challenge')}</h2>
+					<p class="text-white/75 leading-relaxed">{t('projects.weelPlannerDetail.case.challengeText')}</p>
+				</div>
+				<div>
+					<h2 class="text-xl font-semibold text-[#ebcb8b] mb-3">{t('projects.weelPlannerDetail.case.role')}</h2>
+					<p class="text-white/75 leading-relaxed">{t('projects.weelPlannerDetail.case.roleText')}</p>
+				</div>
+				<div>
+					<h2 class="text-xl font-semibold text-[#ebcb8b] mb-3">{t('projects.weelPlannerDetail.case.result')}</h2>
+					<p class="text-white/75 leading-relaxed">{t('projects.weelPlannerDetail.case.resultText')}</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-16 md:py-24">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<h2 class="text-2xl md:text-3xl font-bold mb-10">{t('projects.weelPlannerDetail.screensTitle')}</h2>
+
+				<div
+					class="flex gap-4 md:gap-6 overflow-x-auto pb-6 snap-x snap-mandatory scroll-smooth weel-planner-carousel"
+					id="weel-planner-carousel"
+				>
+					{
+						carouselScreens.map((screen, i) => (
+							<figure
+								class:list={[
+									'snap-center shrink-0 flex flex-col items-center',
+									i === 0 ? 'weel-planner-carousel-slide is-active' : 'weel-planner-carousel-slide',
+								]}
+								data-slide={i}
+							>
+								<div class="rounded-[1.75rem] p-1 transition-colors weel-planner-slide-frame">
+									<img
+										src={screen.src}
+										alt=""
+										class="w-[140px] md:w-[180px] rounded-[1.5rem] shadow-xl"
+										loading="lazy"
+										decoding="async"
+									/>
+								</div>
+								<figcaption class="mt-4 text-sm text-white/60">{t(screen.key, screen.label)}</figcaption>
+							</figure>
+						))
+					}
+				</div>
+
+				<div class="flex justify-center gap-2 mt-4" id="weel-planner-carousel-dots" role="tablist" aria-label="Screens">
+					{
+						carouselScreens.map((_, i) => (
+							<button
+								type="button"
+								class:list={['w-2 h-2 rounded-full transition-colors', i === 0 ? 'bg-[#ebcb8b]' : 'bg-white/25']}
+								data-dot={i}
+								aria-label={`Screen ${i + 1}`}
+								aria-selected={i === 0 ? 'true' : 'false'}
+							/>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="py-16 md:py-24 border-t border-white/10">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<h2 class="text-2xl md:text-3xl font-bold mb-10">{t('projects.weelPlannerDetail.featuresTitle')}</h2>
+
+				<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+					{
+						features.map((feature) => (
+							<div class="bg-[#141414] border border-white/10 rounded-xl p-6 hover:border-[#ebcb8b]/30 transition-colors">
+								<div class="w-10 h-10 rounded-lg bg-[#ebcb8b]/15 flex items-center justify-center mb-4 text-[#ebcb8b]">
+									{feature.icon === 'star' && (
+										<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+										</svg>
+									)}
+									{feature.icon === 'map' && (
+										<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												stroke-width="2"
+												d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"
+											/>
+										</svg>
+									)}
+									{feature.icon === 'document' && (
+										<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												stroke-width="2"
+												d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+											/>
+										</svg>
+									)}
+									{feature.icon === 'folder' && (
+										<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												stroke-width="2"
+												d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"
+											/>
+										</svg>
+									)}
+									{feature.icon === 'users' && (
+										<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												stroke-width="2"
+												d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+											/>
+										</svg>
+									)}
+									{feature.icon === 'bell' && (
+										<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												stroke-width="2"
+												d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"
+											/>
+										</svg>
+									)}
+								</div>
+								<h3 class="font-semibold mb-2">{t(feature.titleKey)}</h3>
+								<p class="text-sm text-white/60 leading-relaxed">{t(feature.descKey)}</p>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</section>
+
+		<section class="py-16 md:py-24 border-t border-white/10">
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+					<div>
+						<h2 class="text-2xl md:text-3xl font-bold mb-4">{t('projects.weelPlannerDetail.playSection.title')}</h2>
+						<p class="text-white/70 leading-relaxed mb-8">{t('projects.weelPlannerDetail.playSection.description')}</p>
+						<dl class="space-y-0">
+							{
+								playDetails.map((row, i) => (
+									<div
+										class:list={[
+											'flex justify-between items-center py-4 text-sm',
+											i < playDetails.length - 1 && 'border-b border-white/10',
+										]}
+									>
+										<dt class="text-white/60">{t(row.labelKey)}</dt>
+										<dd class="text-[#ebcb8b] font-medium">{t(row.valueKey)}</dd>
+									</div>
+								))
+							}
+						</dl>
+					</div>
+					<div class="flex justify-center gap-4 md:gap-6">
+						<img
+							src="/projects/weel-planner/screen-timezone.png"
+							alt="Weel Planner time zones dial on Android"
+							class="w-[42%] max-w-[200px] rounded-[1.75rem] shadow-2xl ring-1 ring-white/10"
+							loading="lazy"
+							decoding="async"
+						/>
+						<img
+							src="/projects/weel-planner/screen-event.png"
+							alt="Weel Planner new event editor on Android"
+							class="w-[42%] max-w-[200px] rounded-[1.75rem] shadow-2xl ring-1 ring-white/10 translate-y-6"
+							loading="lazy"
+							decoding="async"
+						/>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="py-20 md:py-28 border-t border-white/10">
+			<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<img
+					src="/projects/weel-planner/weel-planner-app-icon.png"
+					alt=""
+					width="48"
+					height="48"
+					class="w-12 h-12 rounded-xl mx-auto mb-6"
+					aria-hidden="true"
+				/>
+				<h2 class="text-2xl md:text-4xl font-bold mb-4">{t('projects.weelPlannerDetail.cta.title')}</h2>
+				<p class="text-white/70 mb-8 leading-relaxed">{t('projects.weelPlannerDetail.cta.subtitle')}</p>
+				<a
+					href={BOOKING_URL}
+					class="inline-flex items-center justify-center bg-[#ebcb8b] text-[#0a0a0a] font-semibold px-10 py-4 rounded-full hover:bg-[#d9b872] transition-colors"
+				>
+					{t('projects.weelPlannerDetail.cta.button')}
+				</a>
+				<p class="text-xs text-white/40 mt-16">{t('projects.weelPlannerDetail.copyright')}</p>
+			</div>
+		</section>
+	</div>
+</Layout>
+
+<style is:global>
+	body:has(.weel-planner-case) header {
+		background-color: #0a0a0a;
+		border-color: rgba(255, 255, 255, 0.1);
+	}
+
+	body:has(.weel-planner-case) header a:not(.contact-btn),
+	body:has(.weel-planner-case) header button:not(.contact-btn):not([data-theme-toggle]),
+	body:has(.weel-planner-case) header .text-foreground\/70 {
+		color: rgba(255, 255, 255, 0.75);
+	}
+
+	body:has(.weel-planner-case) header [data-theme-toggle] {
+		border-color: rgba(255, 255, 255, 0.25);
+		color: rgba(255, 255, 255, 0.85);
+	}
+
+	body:has(.weel-planner-case) header .header-utilities {
+		border-color: rgba(255, 255, 255, 0.15);
+	}
+
+	body:has(.weel-planner-case) header .contact-btn {
+		background-color: #ebcb8b;
+		color: #0a0a0a;
+	}
+
+	body:has(.weel-planner-case) header a:not(.contact-btn):hover,
+	body:has(.weel-planner-case) header [data-lang].text-primary {
+		color: #ebcb8b;
+	}
+
+	body:has(.weel-planner-case) header .text-primary,
+	body:has(.weel-planner-case) header [data-lang].text-primary {
+		color: #ebcb8b;
+	}
+
+	body:has(.weel-planner-case) footer {
+		display: none;
+	}
+
+	body:has(.weel-planner-case) {
+		background-color: #0a0a0a;
+	}
+
+	.weel-planner-carousel-slide.is-active .weel-planner-slide-frame {
+		box-shadow: 0 0 0 2px #ebcb8b;
+		border-radius: 1.85rem;
+	}
+</style>
+
+<script>
+	const carousel = document.getElementById('weel-planner-carousel');
+	const dots = document.querySelectorAll('#weel-planner-carousel-dots [data-dot]');
+	const slides = document.querySelectorAll('.weel-planner-carousel-slide');
+
+	function setActive(index: number) {
+		slides.forEach((slide, i) => {
+			slide.classList.toggle('is-active', i === index);
+		});
+		dots.forEach((dot, i) => {
+			dot.classList.toggle('bg-[#ebcb8b]', i === index);
+			dot.classList.toggle('bg-white/25', i !== index);
+			dot.setAttribute('aria-selected', i === index ? 'true' : 'false');
+		});
+	}
+
+	dots.forEach((dot) => {
+		dot.addEventListener('click', () => {
+			const index = Number(dot.getAttribute('data-dot'));
+			const slide = slides[index];
+			if (carousel && slide) {
+				slide.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+				setActive(index);
+			}
+		});
+	});
+
+	if (carousel) {
+		carousel.addEventListener(
+			'scroll',
+			() => {
+				let closest = 0;
+				let minDist = Infinity;
+				slides.forEach((slide, i) => {
+					const rect = slide.getBoundingClientRect();
+					const carouselRect = carousel.getBoundingClientRect();
+					const dist = Math.abs(rect.left + rect.width / 2 - (carouselRect.left + carouselRect.width / 2));
+					if (dist < minDist) {
+						minDist = dist;
+						closest = i;
+					}
+				});
+				setActive(closest);
+			},
+			{ passive: true }
+		);
+	}
+</script>
