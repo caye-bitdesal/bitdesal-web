@@ -34,6 +34,7 @@ Respuestas rápidas:
 
 ## Blog
 
+- [El coste de los modelos de IA para programar](https://bitdesal.com/blog/coste-modelos-ia-programar/): precio por tarea, revisión de pull requests con datos reales y qué modelo compensa en cada paso.
 - [Precio cerrado antes de automatizar](https://bitdesal.com/blog/precio-cerrado-automatizacion-empresa/): por qué empezamos con un estudio de procesos de 350 €.
 - [Entrevistas técnicas en la era de la IA](https://bitdesal.com/blog/entrevistas-tecnicas-ia/): qué deberían evaluar las empresas al contratar desarrolladores.
 - [Guía de CI/CD para Android con GitHub Actions](https://bitdesal.com/blog/guia-cicd-android-github-actions/): pipeline en cada PR, release firmado e IA en la revisión.
