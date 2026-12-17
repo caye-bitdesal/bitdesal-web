@@ -28,3 +28,7 @@ Thumbs.db
 
 # Cursor
 .cursor/
+
+# taste-skill audit output
+.taste-skill/
+shots/

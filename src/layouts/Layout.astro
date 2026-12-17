@@ -71,6 +71,12 @@ if (breadcrumbItems.length >= 2) {
 const jsonLd = buildSiteGraph(lang, jsonLdNodes);
 
 const ogImageUrl = new URL(ogImage, SITE_ORIGIN).href;
+const SKIP_LABEL: Record<string, string> = {
+	es: 'Saltar al contenido',
+	en: 'Skip to content',
+	fi: 'Siirry sisältöön',
+	va: 'Salta al contingut',
+};
 ---
 
 <!doctype html>
@@ -168,9 +174,10 @@ const ogImageUrl = new URL(ogImage, SITE_ORIGIN).href;
 		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 	</head>
 	<body class="min-h-screen flex flex-col overflow-x-hidden">
+		<a href="#contenido" class="skip-link">{SKIP_LABEL[lang] ?? SKIP_LABEL.es}</a>
 		<Header />
 		<Breadcrumbs items={breadcrumbItems} />
-		<main class="flex-1">
+		<main id="contenido" class="flex-1">
 			<slot />
 		</main>
 		<Footer />
