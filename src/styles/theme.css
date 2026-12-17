@@ -1,78 +1,100 @@
 @custom-variant dark (&:is(.dark *));
 
+/*
+ * Nordic + Mediterranean look:
+ * Nordic calm (frost, slate, lichen, lots of air) + Mediterranean workshop
+ * (cobalt azulejo, ochre accent, warm sand). See docs/design-direction.md.
+ */
 :root {
   --font-size: 16px;
-  --background: #ffffff;
-  --foreground: #1a1a1a;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Named palette */
+  --frost: #f2f4f3;
+  --slate: #24303a;
+  --cobalt: #2a5aa8;
+  --lichen: #7fa597;
+  --lichen-ink: #4f7567;
+  --ochre: #d9a23b;
+  --sand: #f1eadb;
+  --mist: #e8edef;
+
+  --background: var(--frost);
+  --foreground: var(--slate);
   --card: #ffffff;
-  --card-foreground: #1a1a1a;
+  --card-foreground: var(--slate);
   --popover: #ffffff;
-  --popover-foreground: #1a1a1a;
-  --primary: #2d5f5d;
+  --popover-foreground: var(--slate);
+  --primary: var(--cobalt);
   --primary-foreground: #ffffff;
-  --secondary: #f5ebe0;
-  --secondary-foreground: #1a1a1a;
-  --muted: #f5ebe0;
-  --muted-foreground: #6b7280;
-  --accent: #2d5f5d;
+  --secondary: var(--sand);
+  --secondary-foreground: var(--slate);
+  --muted: var(--mist);
+  --muted-foreground: #5a6872;
+  --accent: var(--lichen-ink);
   --accent-foreground: #ffffff;
-  --destructive: #dc2626;
+  --destructive: #c2410c;
   --destructive-foreground: #ffffff;
-  --border: rgba(45, 95, 93, 0.1);
+  --border: rgba(36, 48, 58, 0.12);
   --input: transparent;
-  --input-background: #f9fafb;
-  --switch-background: #e5e7eb;
+  --input-background: #ffffff;
+  --switch-background: #d6dddf;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #2d5f5d;
-  --chart-1: #2d5f5d;
-  --chart-2: #f5ebe0;
-  --chart-3: #6b7280;
-  --chart-4: #4b5563;
-  --chart-5: #9ca3af;
-  --radius: 0.5rem;
-  --sidebar: #f9fafb;
-  --sidebar-foreground: #1a1a1a;
-  --sidebar-primary: #2d5f5d;
+  --ring: var(--cobalt);
+  --chart-1: var(--cobalt);
+  --chart-2: var(--lichen);
+  --chart-3: var(--ochre);
+  --chart-4: #5a6872;
+  --chart-5: #b9c6cc;
+  --radius: 0.75rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--slate);
+  --sidebar-primary: var(--cobalt);
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #f5ebe0;
-  --sidebar-accent-foreground: #1a1a1a;
-  --sidebar-border: rgba(45, 95, 93, 0.1);
-  --sidebar-ring: #2d5f5d;
+  --sidebar-accent: var(--sand);
+  --sidebar-accent-foreground: var(--slate);
+  --sidebar-border: rgba(36, 48, 58, 0.12);
+  --sidebar-ring: var(--cobalt);
+  --brand-deep: var(--slate);
+  --cta-cream: var(--sand);
+  --tile-line: #b9c6cc;
 }
 
-/* Dark mode — aligned with Figma Make (charcoal base + #5da399 accent) */
+/* Dark mode: a Nordic winter night, cobalt lifted for contrast */
 .dark {
-  --background: #0b1111;
-  --foreground: #f5f5f4;
-  --card: #171f1e;
-  --card-foreground: #f5f5f4;
-  --popover: #171f1e;
-  --popover-foreground: #f5f5f4;
-  --primary: #5da399;
-  --primary-foreground: #0b1111;
-  --secondary: #0f1615;
-  --secondary-foreground: #e4e4e7;
-  --muted: #141c1b;
-  --muted-foreground: #9ca3af;
-  --accent: #5da399;
-  --accent-foreground: #0b1111;
+  --background: #151c22;
+  --foreground: #eef1f0;
+  --card: #1e272f;
+  --card-foreground: #eef1f0;
+  --popover: #1e272f;
+  --popover-foreground: #eef1f0;
+  --primary: #8fb0e6;
+  --primary-foreground: #151c22;
+  --secondary: #1a2229;
+  --secondary-foreground: #e4e9ea;
+  --muted: #1a2229;
+  --muted-foreground: #a3afb7;
+  --accent: #9cc2b4;
+  --accent-foreground: #151c22;
   --destructive: #f87171;
-  --destructive-foreground: #0b1111;
-  --border: rgba(255, 255, 255, 0.08);
-  --input-background: #141c1b;
-  --switch-background: #374151;
-  --ring: #5da399;
-  --chart-1: #5da399;
-  --chart-2: #1a3a38;
-  --chart-3: #9ca3af;
-  --sidebar: #171f1e;
-  --sidebar-foreground: #f5f5f4;
-  --sidebar-primary: #5da399;
-  --sidebar-accent: #0f1615;
-  --sidebar-border: rgba(255, 255, 255, 0.08);
-  --brand-deep: #1a3a38;
-  --cta-cream: #f0ede7;
+  --destructive-foreground: #151c22;
+  --border: rgba(255, 255, 255, 0.09);
+  --input-background: #1a2229;
+  --switch-background: #3a4752;
+  --ring: #8fb0e6;
+  --chart-1: #8fb0e6;
+  --chart-2: #9cc2b4;
+  --chart-3: #e3b65c;
+  --sidebar: #1e272f;
+  --sidebar-foreground: #eef1f0;
+  --sidebar-primary: #8fb0e6;
+  --sidebar-accent: #1a2229;
+  --sidebar-border: rgba(255, 255, 255, 0.09);
+  --brand-deep: #0f151a;
+  --cta-cream: var(--sand);
+  --tile-line: #33414c;
 }
 
 @theme inline {
@@ -242,3 +264,70 @@
   }
 }
 
+
+/*
+ * Brand surfaces (light + dark).
+ * Full-width coloured bands use slate ink instead of a gradient, with a thin
+ * line-drawn azulejo pattern fading in from the right edge.
+ */
+@layer utilities {
+  section.page-hero,
+  section.bg-primary.text-white {
+    position: relative;
+    isolation: isolate;
+    background-image: none;
+    background-color: var(--brand-deep);
+    color: #f2f4f3;
+  }
+
+  section.page-hero::after,
+  section.bg-primary.text-white::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: min(44%, 520px);
+    z-index: -1;
+    pointer-events: none;
+    background-image: url("/azulejo-line.svg");
+    background-size: 112px 112px;
+    opacity: 0.16;
+    -webkit-mask-image: linear-gradient(to left, #000 20%, transparent);
+    mask-image: linear-gradient(to left, #000 20%, transparent);
+  }
+
+  @media (max-width: 767px) {
+    section.page-hero::after,
+    section.bg-primary.text-white::after {
+      width: 40%;
+      opacity: 0.14;
+    }
+  }
+
+  /* Buttons that sit on slate bands: ochre fill reads warmer than white */
+  section.page-hero a.bg-white,
+  section.bg-primary.text-white a.bg-white {
+    background-color: var(--ochre);
+    color: var(--slate);
+  }
+
+  section.page-hero a.bg-white:hover,
+  section.bg-primary.text-white a.bg-white:hover {
+    background-color: color-mix(in srgb, var(--ochre) 88%, white);
+  }
+}
+
+/* Home hero: the one orchestrated moment, the cobalt tile settling into place */
+@media (prefers-reduced-motion: no-preference) {
+  .azulejo-hero-tile {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: azulejo-settle 900ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+  }
+}
+
+@keyframes azulejo-settle {
+  from {
+    opacity: 0;
+    transform: scale(0.86) rotate(-8deg);
+  }
+}

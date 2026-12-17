@@ -7,18 +7,16 @@
  * bf-callout | bf-idea | bf-highlight | bf-steps | bf-triptych | bf-conclusion
  */
 
-@import "@fontsource-variable/manrope";
-@import "@fontsource-variable/dm-sans";
 
 .bf-article {
-  --bf-heading: "Manrope Variable", Manrope, ui-sans-serif, system-ui, sans-serif;
-  --bf-body: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --bf-accent: #2d5f5d;
+  --bf-heading: var(--font-display);
+  --bf-body: var(--font-body);
+  --bf-accent: var(--primary);
   --bf-main-max: 1100px;
   font-family: var(--bf-body);
-  --bf-accent-deep: #1a3a38;
-  --bf-cream: #f5ebe0;
-  --bf-mint: #e8f2f1;
+  --bf-accent-deep: var(--slate);
+  --bf-cream: var(--secondary);
+  --bf-mint: var(--muted);
   --bf-img-radius: 8px;
   display: flex;
   flex-direction: column;
