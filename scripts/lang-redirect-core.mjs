@@ -32,6 +32,7 @@ const ES_ONLY_FALLBACK = {
 	'automatizacion-procesos-ia': 'consultoria-ia',
 	'agentes-ia-empresas': 'consultoria-ia',
 	'consultoria-ia-alicante-elche': 'consultoria-ia',
+	'consultoria-ia-elche': 'consultoria-ia',
 };
 
 export function resolveLocalizedSlug(slug, lang) {

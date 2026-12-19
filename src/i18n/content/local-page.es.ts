@@ -40,6 +40,7 @@ export const localPage = {
 		auto: 'Automatización de procesos con IA',
 		agents: 'Agentes de IA para empresas',
 		prices: 'Casos y precios',
+		elche: 'Consultoría de IA en Elche',
 	},
 	faq: {
 		title: 'Preguntas frecuentes',

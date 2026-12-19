@@ -10,6 +10,7 @@ export type PageSeoId =
 	| 'processAutomation'
 	| 'aiAgents'
 	| 'localElche'
+	| 'localElcheCity'
 	| 'pricing'
 	| 'workAndPricing'
 	| 'about'
@@ -130,6 +131,23 @@ const seoByPage: Record<PageSeoId, Record<Language, SeoEntry>> = {
 			title: 'Agentes de IA para empresas: qué son y casos reales · Bitdesal',
 			description:
 				'Un agente de IA lee, decide y actúa en WhatsApp, documentos y presupuestos. Una persona confirma lo que compromete. Agenda 30 minutos gratis.',
+		},
+	},
+	localElcheCity: {
+		es: {
+			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			description:
+				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
+		},
+		en: {
+			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			description:
+				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
+		},
+		fi: {
+			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			description:
+				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
 		},
 	},
 	localElche: {

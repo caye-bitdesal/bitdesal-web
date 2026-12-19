@@ -208,6 +208,7 @@ async function main() {
 			'processAutomation',
 			'aiAgents',
 			'localElche',
+			'localElcheCity',
 			'pricing',
 			'workAndPricing',
 			'about',
