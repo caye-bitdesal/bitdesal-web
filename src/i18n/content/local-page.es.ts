@@ -10,7 +10,7 @@ export const localPage = {
 	},
 	where: {
 		title: 'Quiénes somos y dónde estamos',
-		p1: 'Somos dos. Caye Ruiz fundó Bitdesal después de veinte años en software. Ramiro Santamaría es socio y se ocupa de automatización e IT. No somos una red de oficinas: la sede está en Elche (Alicante) y el trabajo del día a día es directo con quien lo encarga.',
+		p1: 'Somos dos. Caye Ruiz, ingeniero superior en Informática, fundó Bitdesal después de veinte años en software. Ramiro Santamaría es socio y se ocupa de automatización e IT. No somos una red de oficinas: la sede está en Elche (Alicante) y el trabajo del día a día es directo con quien lo encarga.',
 		p2: 'Las reuniones presenciales las planteamos en Elche, Alicante provincia, Valencia y Murcia. Para el resto de España, podemos ver, aunque en principio en remoto. No hace falta estar en la provincia para trabajar con nosotros; sí ayuda cuando el proceso hay que verlo en el taller, en la obra o en la oficina.',
 		p3: 'Trabajar con un consultor de IA cercano tiene una ventaja práctica: el proceso se entiende mejor viéndolo. Una mañana en tu taller, tu obra o tu oficina de Elche o Alicante suele ahorrar semanas de correos.',
 	},
@@ -46,7 +46,7 @@ export const localPage = {
 		title: 'Preguntas frecuentes',
 		who: {
 			q: '¿Qué consultoría de IA hay en Elche y Alicante?',
-			a: 'Bitdesal es una consultoría de IA y desarrollo de software con sede en Elche (Alicante). La forman Caye Ruiz, con más de veinte años en software y ex Lead Android de Kivra en Finlandia, y Ramiro Santamaría, especializado en automatización con IA e IT. Trabajamos con pymes de Elche, Alicante y el resto de la provincia, en persona u online.',
+			a: 'Bitdesal es una consultoría de IA y desarrollo de software con sede en Elche (Alicante). La forman Caye Ruiz, ingeniero superior en Informática con más de veinte años en software (backend, front-end y móvil), y Ramiro Santamaría, especializado en automatización con IA e IT. Trabajamos con pymes de Elche, Alicante y el resto de la provincia, en persona u online.',
 		},
 		what: {
 			q: '¿Qué hace un consultor de IA para una pyme de Alicante?',

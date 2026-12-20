@@ -84,7 +84,7 @@ export const localElchePage = {
 	},
 	team: {
 		title: 'Quién va a ir a tu empresa',
-		p1: 'Somos dos. Caye Ruiz fundó Bitdesal después de veinte años haciendo software, siete de ellos al frente de la app Android de Kivra en Finlandia. Ramiro Santamaría se ocupa de la automatización y la parte de IT.',
+		p1: 'Somos dos. Caye Ruiz es ingeniero superior en Informática. Antes de fundar Bitdesal pasó veinte años haciendo software de todo tipo (backend, front-end y apps móviles) en España, Suiza y Finlandia. Ramiro Santamaría se ocupa de la automatización y la parte de IT.',
 		p2: 'No hay una red de oficinas ni un equipo comercial. La persona que viene a ver tu proceso es la misma que después lo construye y te forma para usarlo.',
 		link: 'Conócenos',
 	},
@@ -118,7 +118,7 @@ export const localElchePage = {
 		title: 'Preguntas frecuentes',
 		who: {
 			q: '¿Hay consultoras de IA con sede en Elche?',
-			a: 'Sí. Bitdesal es una consultoría de IA y desarrollo de software con sede en Elche. La forman Caye Ruiz, con más de veinte años en software, y Ramiro Santamaría, especializado en automatización con IA e IT. Trabajamos con pymes de Elche en persona y con el resto de España en remoto.',
+			a: 'Sí. Bitdesal es una consultoría de IA y desarrollo de software con sede en Elche. La forman Caye Ruiz, ingeniero superior en Informática con más de veinte años en software, y Ramiro Santamaría, especializado en automatización con IA e IT. Trabajamos con pymes de Elche en persona y con el resto de España en remoto.',
 		},
 		visit: {
 			q: '¿Venís a mi empresa en Elche?',

@@ -8,20 +8,20 @@ export type BlogAuthorId = 'caye' | 'ramiro';
 
 export const authorBlurb: Record<Language, Record<BlogAuthorId, string>> = {
 	es: {
-		caye: 'Caye Ruiz es fundador de Bitdesal y consultor Android e IA. De 2019 a 2025 fue Lead Android de Kivra Finlandia.',
+		caye: 'Caye Ruiz es fundador de Bitdesal e ingeniero superior en Informática. Lleva 20 años desarrollando backend, front-end y apps móviles.',
 		ramiro:
 			'Ramiro Santamaría es socio de Bitdesal. Se ocupa de la automatización con IA y de la parte de IT.',
 	},
 	en: {
-		caye: 'Caye Ruiz is the founder of Bitdesal and an Android and AI consultant. From 2019 to 2025 he was Lead Android at Kivra Finland.',
+		caye: 'Caye Ruiz is the founder of Bitdesal and holds an M.S. in Computer Science. He has spent 20 years building backend, front-end and mobile software.',
 		ramiro: 'Ramiro Santamaría is a partner at Bitdesal. He works on AI automation and IT.',
 	},
 	fi: {
-		caye: 'Caye Ruiz on Bitdesalin perustaja sekä Android- ja tekoälykonsultti. Vuosina 2019–2025 hän oli Kivra Finlandin Lead Android.',
+		caye: 'Caye Ruiz on Bitdesalin perustaja ja tietojenkäsittelytieteen maisteri. Hän on tehnyt 20 vuotta backend-, front-end- ja mobiilikehitystä.',
 		ramiro: 'Ramiro Santamaría on Bitdesalin osakas. Hän vastaa tekoälyautomaatiosta ja IT:stä.',
 	},
 	va: {
-		caye: 'Caye Ruiz és el fundador de Bitdesal i consultor Android i IA. Del 2019 al 2025 va ser Lead Android a Kivra Finlàndia.',
+		caye: 'Caye Ruiz és el fundador de Bitdesal i enginyer superior en Informàtica. Fa 20 anys que desenvolupa backend, front-end i aplicacions mòbils.',
 		ramiro:
 			'Ramiro Santamaría és soci de Bitdesal. S\'ocupa de l\'automatització amb IA i de la part d\'IT.',
 	},

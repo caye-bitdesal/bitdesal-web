@@ -292,6 +292,11 @@ export function buildSiteGraph(lang: Language, extraNodes: JsonLdNode[] = []): J
 		jobTitle: cayeJobTitle(lang),
 		url: `${SITE_ORIGIN}/caye/`,
 		worksFor: { '@id': ORG_ID },
+		alumniOf: {
+			'@type': 'CollegeOrUniversity',
+			name: 'Universidad Alfonso X el Sabio',
+			sameAs: 'https://es.wikipedia.org/wiki/Universidad_Alfonso_X_el_Sabio',
+		},
 		knowsAbout: KNOWS_ABOUT_BY_LANG[lang],
 		sameAs: [
 			caye?.linkedin,

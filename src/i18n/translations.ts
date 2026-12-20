@@ -446,7 +446,7 @@ export const translations: Record<Language, any> = {
 			},
 			behind: {
 				title: 'Quién está detrás',
-				text: 'Somos un equipo de ingenieros con experiencia en cinco países: España, Suiza, Finlandia, Estados Unidos y Australia. Caye Ruiz, fundador, lideró durante 7 años la app Android de Kivra, usada por cientos de miles de personas. Ramiro Santamaría combina desarrollo de apps, operaciones de IT y orquestación de agentes de IA. Hoy trabajamos con empresas que quieren tecnología que funcione, sin complicaciones.',
+				text: 'Somos un equipo de ingenieros con experiencia en cinco países: España, Suiza, Finlandia, Estados Unidos y Australia. Caye Ruiz, fundador, es ingeniero superior en Informática y lleva veinte años haciendo software de todo tipo: backend, front-end y apps móviles. Ramiro Santamaría combina desarrollo de apps, operaciones de IT y orquestación de agentes de IA. Hoy trabajamos con empresas que quieren tecnología que funcione, sin complicaciones.',
 			},
 			logos: {
 				title: 'Experiencia en empresas como',
@@ -1327,7 +1327,7 @@ export const translations: Record<Language, any> = {
 			team: {
 				title: 'Equipo',
 				cayeBio:
-					'Ingeniero de software con 20 años de experiencia en España, Suiza y Finlandia. Caye lideró el desarrollo Android de Kivra Finlandia durante 7 años y fundó Bitdesal en 2025.',
+					'Ingeniero superior en Informática por la Universidad Alfonso X el Sabio. Lleva 20 años haciendo software en España, Suiza y Finlandia, de backend a front-end y móvil, y fundó Bitdesal en 2025.',
 				ramiro: {
 					name: 'Ramiro Santamaría',
 					title: 'Automatización con IA e IT',
@@ -1339,7 +1339,7 @@ export const translations: Record<Language, any> = {
 				role: 'Caye Ruiz · Software e Ingeniería con IA',
 			},
 			stats: {
-				line: '20 años · 99,9 % sin fallos · versiones mensuales durante 7 años · 30+ desarrolladores formados · 5 países',
+				line: 'Ingeniero superior en Informática · 20 años · backend, front-end y móvil · 30+ desarrolladores formados · 5 países',
 			},
 			caye: {
 				androidConsultingBefore: 'Hoy ofrezco ese criterio a empresas en España con la ',
@@ -1560,7 +1560,7 @@ export const translations: Record<Language, any> = {
 			},
 			education: {
 				title: 'Formación',
-				degree: 'Ingeniería Informática (Ingeniería del Software)',
+				degree: 'Ingeniería Superior en Informática (Ingeniería del Software)',
 				institution: 'Universidad Alfonso X el Sabio — Villanueva de la Cañada, España',
 				dates: '2000 – 2006',
 			},
@@ -2004,7 +2004,7 @@ export const translations: Record<Language, any> = {
 			},
 			behind: {
 				title: 'Who is behind Bitdesal',
-				text: 'We are a team of engineers with experience in five countries: Spain, Switzerland, Finland, the United States and Australia. Caye Ruiz, founder, led Kivra’s Android app for seven years, used by hundreds of thousands of people. Ramiro Santamaría combines app development, IT operations and AI agent orchestration. Today we work with businesses that want technology that works, without unnecessary complexity.',
+				text: 'We are a team of engineers with experience in five countries: Spain, Switzerland, Finland, the United States and Australia. Caye Ruiz, the founder, holds an M.S. in Computer Science and has spent twenty years building every kind of software: backend, front-end and mobile apps. Ramiro Santamaría combines app development, IT operations and AI agent orchestration. Today we work with businesses that want technology that works, without unnecessary complexity.',
 			},
 			logos: {
 				title: 'Experience at companies such as',
@@ -2814,7 +2814,7 @@ export const translations: Record<Language, any> = {
 				role: 'Caye Ruiz · Founder of Bitdesal',
 			},
 			stats: {
-				line: '20 years · 99.9% crash-free · monthly releases for 7 years · 30+ developers trained · 5 countries',
+				line: 'M.S. in Computer Science · 20 years · backend, front-end and mobile · 30+ developers trained · 5 countries',
 			},
 			company: {
 				p1: 'Bitdesal was born from a simple idea: good engineering shouldn’t be reserved for big companies.',
@@ -2836,7 +2836,7 @@ export const translations: Record<Language, any> = {
 			team: {
 				title: 'Team',
 				cayeBio:
-					'Software engineer with 20 years of experience in Spain, Switzerland and Finland. Caye led Android development for Kivra Finland for seven years and founded Bitdesal in 2025.',
+					'M.S. in Computer Science from Universidad Alfonso X el Sabio. Caye has spent 20 years building software in Spain, Switzerland and Finland, from backend to front-end and mobile, and founded Bitdesal in 2025.',
 				ramiro: {
 					name: 'Ramiro Santamaría',
 					title: 'AI automation and IT',
@@ -3428,7 +3428,7 @@ export const translations: Record<Language, any> = {
 			},
 			behind: {
 				title: 'Kuka on taustalla',
-				text: 'Olemme insinööritiimi, jolla on kokemusta viidestä maasta: Espanja, Sveitsi, Suomi, Yhdysvallat ja Australia. Perustaja Caye Ruiz johti seitsemän vuotta Kivran Android-sovellusta, jota käyttivät satojatuhannet ihmiset. Ramiro Santamaría yhdistää sovelluskehityksen, IT-operaatiot ja tekoälyagenttien orkestraation. Tänään autamme yrityksiä, jotka haluavat teknologian toimivan ilman turhaa monimutkaisuutta.',
+				text: 'Olemme insinööritiimi, jolla on kokemusta viidestä maasta: Espanja, Sveitsi, Suomi, Yhdysvallat ja Australia. Perustaja Caye Ruiz on tietojenkäsittelytieteen maisteri ja on tehnyt kaksikymmentä vuotta kaikenlaisia ohjelmistoja: backendiä, front-endiä ja mobiilisovelluksia. Ramiro Santamaría yhdistää sovelluskehityksen, IT-operaatiot ja tekoälyagenttien orkestraation. Tänään autamme yrityksiä, jotka haluavat teknologian toimivan ilman turhaa monimutkaisuutta.',
 			},
 			whyBitdesal: {
 				title: 'Miksi Bitdesal?',
@@ -4315,7 +4315,7 @@ export const translations: Record<Language, any> = {
 				role: 'Caye Ruiz · Bitdesalin perustaja',
 			},
 			stats: {
-				line: '20 vuotta · 99,9 % ilman kaatumisia · kuukausijulkaisut 7 vuoden ajan · yli 30 koulutettua kehittäjää · 5 maata',
+				line: 'Tietojenkäsittelytieteen maisteri · 20 vuotta · backend, front-end ja mobiili · yli 30 koulutettua kehittäjää · 5 maata',
 			},
 			company: {
 				p1: 'Bitdesal syntyi yksinkertaisesta ajatuksesta: hyvä insinöörityö ei saisi olla vain suurten yritysten etuoikeus.',
@@ -4337,7 +4337,7 @@ export const translations: Record<Language, any> = {
 			team: {
 				title: 'Tiimi',
 				cayeBio:
-					'Ohjelmistoinsinööri, 20 vuoden kokemus Espanjassa, Sveitsissä ja Suomessa. Caye johti Kivra Suomen Android-kehitystä seitsemän vuotta ja perusti Bitdesalin vuonna 2025.',
+					'Tietojenkäsittelytieteen maisteri, Universidad Alfonso X el Sabio. Caye on tehnyt ohjelmistoja 20 vuotta Espanjassa, Sveitsissä ja Suomessa backendistä front-endiin ja mobiiliin, ja perusti Bitdesalin vuonna 2025.',
 				ramiro: {
 					name: 'Ramiro Santamaría',
 					title: 'Tekoälyautomaatio ja IT',
