@@ -23,8 +23,8 @@ export const localElchePage = {
 		title: 'Somos de Elche',
 		p1: 'Bitdesal tiene la sede en Elche y aquí vivimos. Si tu taller está en Carrús, tu tienda en el Centro o tu almacén en el Camp d\'Elx, nos acercamos a ver cómo trabajáis.',
 		p2: 'Preferimos ver el proceso en persona: quién recibe el pedido, dónde se apunta y en qué momento alguien lo vuelve a teclear. Una mañana en tu empresa nos cuenta más que una semana de correos.',
-		imageAlt: 'La Torre de Vaillo en el Hort dels Pontos de Elche, iluminada al anochecer entre palmeras',
-		imageCaption: 'Torre de Vaillo, Hort dels Pontos (Elche)',
+		imageAlt: 'La Torre de Vaillo de Elche, iluminada al anochecer entre palmeras',
+		imageCaption: 'Torre de Vaillo (Elche)',
 	},
 	automate: {
 		title: 'Qué se puede automatizar en tu empresa',
