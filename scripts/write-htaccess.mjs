@@ -25,6 +25,7 @@ const SLUGS_FOR_LANG_RULES = [
 	'automatizacion-procesos-ia',
 	'agentes-ia-empresas',
 	'consultoria-ia-alicante-elche',
+	'consultoria-ia-elche',
 	'nosotros',
 	'about',
 	'blog',

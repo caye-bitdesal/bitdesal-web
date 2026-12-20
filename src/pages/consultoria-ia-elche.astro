@@ -1,0 +1,308 @@
+---
+import CtaSection from '../components/CtaSection.astro';
+import FaqSection from '../components/FaqSection.astro';
+import Layout from '../layouts/Layout.astro';
+import '../styles/blog-feature.css';
+import { localElchePage } from '../i18n/content/local-elche.es';
+import { localElchePageEn } from '../i18n/content/local-elche.en';
+import { localElchePageVa } from '../i18n/content/local-elche.va';
+import { useI18n } from '../i18n/useI18n';
+import { localeHref } from '../i18n/localizedRoutes';
+import { sitePath } from '../data/siteNav';
+import { BOOKING_URL, CONTACT_EMAIL, CONTACT_PHONE_E164, SITE_ORIGIN } from '../data/siteConstants';
+import { CAYE_ID, ORG_ID } from '../data/siteJsonLd';
+
+const { lang } = useI18n(Astro);
+const copy = lang === 'va' ? localElchePageVa : lang === 'en' ? localElchePageEn : localElchePage;
+const canonical = new URL(localeHref('consultoria-ia-elche', lang), SITE_ORIGIN).href;
+
+// TODO(caye): sin geo ni Google Business Profile hasta confirmarlos (igual que en /consultoria-ia-alicante-elche/).
+// TODO(caye): no se nombran clientes de Elche a propósito. Añadir caso y testimonios cuando haya permiso.
+
+const localJsonLd = {
+	'@type': 'ProfessionalService',
+	'@id': `${canonical}#local`,
+	name: copy.schema.name,
+	description: copy.hero.summary,
+	url: canonical,
+	image: `${SITE_ORIGIN}/logo.png`,
+	parentOrganization: { '@id': ORG_ID },
+	founder: { '@id': CAYE_ID },
+	email: CONTACT_EMAIL,
+	telephone: CONTACT_PHONE_E164,
+	priceRange: '€€',
+	address: {
+		'@type': 'PostalAddress',
+		addressLocality: copy.schema.city,
+		addressRegion: copy.schema.region,
+		addressCountry: 'ES',
+	},
+	areaServed: copy.schema.areaServed.map(({ type, ...place }) => ({ '@type': type, ...place })),
+	knowsAbout: ['consultoría de IA', 'automatización de procesos con IA', 'agentes de IA'],
+	makesOffer: [
+		{
+			'@type': 'Offer',
+			name: copy.schema.offers.study,
+			price: '350',
+			priceCurrency: 'EUR',
+			itemOffered: { '@type': 'Service', name: copy.schema.offers.studyService, areaServed: copy.schema.city },
+		},
+		{
+			'@type': 'Offer',
+			name: copy.schema.offers.express,
+			priceSpecification: {
+				'@type': 'PriceSpecification',
+				minPrice: '1400',
+				maxPrice: '2250',
+				priceCurrency: 'EUR',
+			},
+			itemOffered: { '@type': 'Service', name: copy.schema.offers.expressService, areaServed: copy.schema.city },
+		},
+	],
+};
+
+const faqItems = Object.values(copy.faq)
+	.filter((item): item is { q: string; a: string } => typeof item === 'object')
+	.map((item) => ({ question: item.q, answer: item.a }));
+---
+
+<Layout seo="localElcheCity" alternates={['es', 'en', 'va']} breadcrumbLabel={copy.breadcrumb} jsonLd={[localJsonLd]}>
+<div class="bf-article elche-landing">
+	<section class="page-hero bg-gradient-to-br from-primary to-primary/80 text-white py-16 md:py-24">
+		<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+			<p class="text-xs font-semibold uppercase tracking-[0.2em] text-white/85 mb-4">{copy.hero.badge}</p>
+			<h1 class="text-4xl md:text-5xl mb-6">{copy.hero.h1}</h1>
+			<div class="space-y-4 text-lg text-white/90 leading-relaxed">
+				<p class="text-xl text-white font-medium">{copy.hero.summary}</p>
+				<p>{copy.hero.lead}</p>
+			</div>
+			<div class="flex flex-wrap gap-4 mt-8">
+				<a
+					href={BOOKING_URL}
+					class="inline-flex items-center gap-2 bg-white text-primary px-8 py-3 rounded-lg hover:bg-white/90 transition-colors dark:bg-[var(--cta-cream)] dark:text-[#0b1111] dark:hover:bg-[#e8e4dc]"
+				>
+					{copy.hero.book}
+				</a>
+				<a
+					href="#precios"
+					class="inline-flex items-center gap-2 border border-white/70 text-white px-8 py-3 rounded-lg hover:bg-white/10 transition-colors"
+				>
+					{copy.hero.secondary}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-10 bg-secondary" aria-labelledby="elche-facts">
+		<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+			<h2 id="elche-facts" class="sr-only">{copy.facts.title}</h2>
+			<dl class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+				{
+					copy.facts.items.map((fact) => (
+						<div class="border-l-2 border-primary/40 pl-4">
+							<dt class="text-xs font-semibold uppercase tracking-wider text-foreground/60 mb-1">{fact.label}</dt>
+							<dd class="text-foreground font-medium leading-snug">{fact.value}</dd>
+						</div>
+					))
+				}
+			</dl>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-white">
+		<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-10 md:grid-cols-2 md:items-center">
+			<div class="space-y-6 text-lg text-foreground/80 leading-relaxed">
+				<h2 class="text-3xl md:text-4xl text-foreground">{copy.city.title}</h2>
+				<p>{copy.city.p1}</p>
+				<p>{copy.city.p2}</p>
+				<blockquote class="bf-pullquote !my-0">{copy.city.quote}</blockquote>
+			</div>
+			<figure>
+				<img
+					src="/images/elche/torre-de-vaillo-1200.webp"
+					srcset="/images/elche/torre-de-vaillo-800.webp 800w, /images/elche/torre-de-vaillo-1200.webp 1200w"
+					sizes="(min-width: 768px) 560px, 100vw"
+					width="1200"
+					height="725"
+					alt={copy.city.imageAlt}
+					loading="lazy"
+					decoding="async"
+					class="w-full h-auto rounded-2xl shadow-sm"
+				/>
+				<figcaption class="mt-3 text-sm text-foreground/60">{copy.city.imageCaption}</figcaption>
+			</figure>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-secondary">
+		<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+			<h2 class="text-3xl md:text-4xl mb-4">{copy.automate.title}</h2>
+			<p class="text-lg text-foreground/80 leading-relaxed mb-10 max-w-3xl">{copy.automate.lead}</p>
+			<div class="elche-grid">
+				{
+					copy.automate.items.map((item, index) => (
+						<article class="elche-grid-col">
+							<span class="bf-triptych-num">{String(index + 1).padStart(2, '0')}</span>
+							<h3>{item.title}</h3>
+							<p>{item.body}</p>
+						</article>
+					))
+				}
+			</div>
+			<p class="mt-10">
+				<a href={copy.automate.href} class="text-primary font-medium hover:underline">{copy.automate.link}</a>
+			</p>
+		</div>
+	</section>
+
+	<section id="precios" class="py-16 md:py-24 bg-white scroll-mt-24">
+		<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+			<h2 class="text-3xl md:text-4xl mb-4">{copy.prices.title}</h2>
+			<p class="text-lg text-foreground/80 leading-relaxed mb-8">{copy.prices.lead}</p>
+			<div class="overflow-x-auto rounded-2xl border border-border">
+				<table class="w-full text-left text-base">
+					<thead class="bg-secondary text-foreground">
+						<tr>
+							<th scope="col" class="px-4 py-3 font-semibold">{copy.prices.headers.item}</th>
+							<th scope="col" class="px-4 py-3 font-semibold whitespace-nowrap">{copy.prices.headers.price}</th>
+							<th scope="col" class="px-4 py-3 font-semibold">{copy.prices.headers.note}</th>
+						</tr>
+					</thead>
+					<tbody>
+						{
+							copy.prices.rows.map((row) => (
+								<tr class="border-t border-border">
+									<th scope="row" class="px-4 py-3 font-medium text-foreground">{row.item}</th>
+									<td class="px-4 py-3 text-foreground whitespace-nowrap">{row.price}</td>
+									<td class="px-4 py-3 text-foreground/75">{row.note}</td>
+								</tr>
+							))
+						}
+					</tbody>
+				</table>
+			</div>
+			<div class="bf-idea">
+				<p class="bf-idea-label">{copy.prices.ideaLabel}</p>
+				<p class="bf-idea-text">{copy.prices.idea}</p>
+			</div>
+			<p>
+				<a href={`${sitePath('/casos-y-precios', lang)}#ia`} class="text-primary font-medium hover:underline">{copy.prices.link}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-secondary">
+		<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-lg text-foreground/80 leading-relaxed">
+			<h2 class="text-3xl md:text-4xl text-foreground">{copy.data.title}</h2>
+			<div class="bf-bento">
+				<div class="bf-bento-card bf-bento-card--cream">
+					<p class="bf-bento-label">{copy.data.howLabel}</p>
+					<h3>{copy.data.howTitle}</h3>
+					<ul class="bf-bento-list">{copy.data.how.map((item) => <li>{item}</li>)}</ul>
+				</div>
+				<div class="bf-bento-card bf-bento-card--dark">
+					<p class="bf-bento-label">{copy.data.ownLabel}</p>
+					<h3>{copy.data.ownTitle}</h3>
+					<ul class="bf-bento-list">{copy.data.own.map((item) => <li>{item}</li>)}</ul>
+				</div>
+			</div>
+			<p>
+				<a href={copy.data.href} class="text-primary font-medium hover:underline">{copy.data.link}</a>
+			</p>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-white">
+		<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-lg text-foreground/80 leading-relaxed">
+			<h2 class="text-3xl md:text-4xl text-foreground">{copy.team.title}</h2>
+			<p>{copy.team.p1}</p>
+			<p>{copy.team.p2}</p>
+			<p><a href={sitePath('/nosotros', lang)} class="text-primary font-medium hover:underline">{copy.team.link}</a></p>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-secondary">
+		<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+			<h2 class="text-3xl md:text-4xl mb-10">{copy.meeting.title}</h2>
+			<ol class="bf-steps max-w-3xl text-lg text-foreground/80 leading-relaxed">
+				{
+					copy.meeting.steps.map((step) => (
+						<li>
+							<strong class="text-foreground font-semibold">{step.title}.</strong> {step.body}
+						</li>
+					))
+				}
+			</ol>
+			<div class="mt-10">
+				<a
+					href={BOOKING_URL}
+					class="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-3 rounded-lg hover:bg-primary/90 transition-colors"
+				>
+					{copy.hero.book}
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-16 md:py-24 bg-white">
+		<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-lg text-foreground/80 leading-relaxed">
+			<h2 class="text-2xl md:text-3xl text-foreground">{copy.nearby.title}</h2>
+			<p>{copy.nearby.p1}</p>
+			<p>
+				<a href={copy.nearby.href} class="text-primary font-medium hover:underline">{copy.nearby.link}</a>
+			</p>
+		</div>
+	</section>
+
+</div>
+
+	<FaqSection title={copy.faq.title} items={faqItems} />
+	<CtaSection variant="ia" />
+</Layout>
+
+<style>
+	.elche-landing {
+		display: block;
+		--bf-heading: inherit;
+		--bf-body: inherit;
+		font-family: inherit;
+	}
+	.elche-landing .bf-bento-card--cream,
+	.elche-landing .bf-steps li {
+		background: var(--card);
+		border: 1px solid var(--border);
+	}
+	.elche-grid {
+		display: grid;
+		border-top: 1px solid var(--border);
+	}
+	.elche-grid-col {
+		padding: 1.75rem 0;
+		border-bottom: 1px solid var(--border);
+	}
+	.elche-grid-col h3 {
+		margin: 0 0 0.5rem;
+		font-size: 1.2rem;
+		font-weight: 500;
+		color: var(--foreground);
+	}
+	.elche-grid-col p {
+		margin: 0;
+		line-height: 1.6;
+		color: color-mix(in srgb, var(--foreground) 72%, transparent);
+	}
+	@media (min-width: 768px) {
+		.elche-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+		.elche-grid-col {
+			padding: 2rem 1.5rem;
+		}
+		.elche-grid-col:not(:nth-child(3n + 1)) {
+			border-left: 1px solid var(--border);
+		}
+		.elche-grid-col:nth-child(3n + 1) {
+			padding-left: 0;
+		}
+	}
+</style>

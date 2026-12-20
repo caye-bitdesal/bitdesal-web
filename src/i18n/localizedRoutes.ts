@@ -38,6 +38,11 @@ const ES_ONLY_SLUGS = new Set([
 	'consultoria-ia-alicante-elche',
 ]);
 
+/** Pages translated to some locales only. Other locales fall back via ES_ONLY_FALLBACK_SLUG. */
+const PARTIAL_LOCALE_SLUGS: Record<string, Language[]> = {
+	'consultoria-ia-elche': ['es', 'en', 'va'],
+};
+
 export function alternatesForPathname(pathname: string): Language[] {
 	const { slug } = stripLocalePrefix(pathname);
 	if (slug.startsWith('blog/')) {
@@ -45,6 +50,7 @@ export function alternatesForPathname(pathname: string): Language[] {
 		if (ES_ONLY_BLOG_SLUGS.has(id)) return ['es'];
 	}
 	if (ES_ONLY_SLUGS.has(slug)) return ['es'];
+	if (PARTIAL_LOCALE_SLUGS[slug]) return PARTIAL_LOCALE_SLUGS[slug];
 	if (slug === 'caye' || slug === 'ramiro') return supportedLanguages;
 	return supportedLanguages;
 }
@@ -111,6 +117,7 @@ const ES_ONLY_FALLBACK_SLUG: Record<string, string> = {
 	'automatizacion-procesos-ia': 'consultoria-ia',
 	'agentes-ia-empresas': 'consultoria-ia',
 	'consultoria-ia-alicante-elche': 'consultoria-ia',
+	'consultoria-ia-elche': 'consultoria-ia',
 };
 
 export function localePathForSwitch(pathname: string, targetLang: Language): string {

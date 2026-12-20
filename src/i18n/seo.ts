@@ -10,6 +10,7 @@ export type PageSeoId =
 	| 'processAutomation'
 	| 'aiAgents'
 	| 'localElche'
+	| 'localElcheCity'
 	| 'pricing'
 	| 'workAndPricing'
 	| 'about'
@@ -130,6 +131,23 @@ const seoByPage: Record<PageSeoId, Record<Language, SeoEntry>> = {
 			title: 'Agentes de IA para empresas: qué son y casos reales · Bitdesal',
 			description:
 				'Un agente de IA lee, decide y actúa en WhatsApp, documentos y presupuestos. Una persona confirma lo que compromete. Agenda 30 minutos gratis.',
+		},
+	},
+	localElcheCity: {
+		es: {
+			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			description:
+				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
+		},
+		en: {
+			title: 'AI consulting in Elche for small businesses, fixed price · Bitdesal',
+			description:
+				'AI consultancy based in Elche: we automate orders, quotes, appointments and paperwork. Published prices and a free first meeting at your premises.',
+		},
+		fi: {
+			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			description:
+				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
 		},
 	},
 	localElche: {
@@ -399,16 +417,16 @@ const seoByPage: Record<PageSeoId, Record<Language, SeoEntry>> = {
 		es: {
 			title: 'Caye Ruiz, fundador y consultor Android e IA · Bitdesal',
 			description:
-				'Perfil de Caye Ruiz: fundador de Bitdesal, consultor Android senior y consultoría de IA. Más de 20 años en software.',
+				'Perfil de Caye Ruiz: ingeniero superior en Informática y fundador de Bitdesal. 20 años en software, de backend a front-end y móvil, y consultoría de IA.',
 		},
 		en: {
 			title: 'Caye Ruiz, founder and Android & AI consultant · Bitdesal',
 			description:
-				'Caye Ruiz — Bitdesal founder, senior Android consultant and AI consulting. 20+ years in software.',
+				'Caye Ruiz: M.S. in Computer Science and founder of Bitdesal. 20 years in software, from backend to front-end and mobile, plus AI consulting.',
 		},
 		fi: {
 			title: 'Caye Ruiz, perustaja ja Android-konsultti · Bitdesal',
-			description: 'Caye Ruiz — Bitdesalin perustaja, senior Android -konsultti ja tekoälykonsultointi.',
+			description: 'Caye Ruiz: tietojenkäsittelytieteen maisteri ja Bitdesalin perustaja. 20 vuotta ohjelmistoja backendistä front-endiin ja mobiiliin sekä tekoälykonsultointia.',
 		},
 	},
 	ramiroProfile: {

@@ -109,7 +109,7 @@ export const localeVa = {
     },
     "behind": {
       "title": "Qui està darrere",
-      "text": "Som un equip d'enginyers amb experiència en cinc països: Espanya, Suïssa, Finlàndia, els Estats Units i Austràlia. Caye Ruiz, fundador, va liderar durant 7 anys l'app Android de Kivra, usada per centenars de milers de persones. Ramiro Santamaría combina desenvolupament d'apps, operacions d'IT i orquestració d'agents d'IA. Hui treballem amb empreses que volen tecnologia que funcione, sense complicacions."
+      "text": "Som un equip d'enginyers amb experiència en cinc països: Espanya, Suïssa, Finlàndia, els Estats Units i Austràlia. Caye Ruiz, fundador, és enginyer superior en Informàtica i fa vint anys que desenvolupa programari de tota mena: backend, front-end i aplicacions mòbils. Ramiro Santamaría combina desenvolupament d'apps, operacions d'IT i orquestració d'agents d'IA. Hui treballem amb empreses que volen tecnologia que funcione, sense complicacions."
     },
     "logos": {
       "title": "Experiència en empreses com"
@@ -263,7 +263,7 @@ export const localeVa = {
     },
     "team": {
       "title": "Equip",
-      "cayeBio": "Enginyer de programari amb 20 anys d'experiència a Espanya, Suïssa i Finlàndia. Caye va liderar el desenvolupament Android de Kivra Finlàndia durant 7 anys i va fundar Bitdesal en 2025.",
+      "cayeBio": "Enginyer superior en Informàtica per la Universidad Alfonso X el Sabio. Fa 20 anys que desenvolupa programari a Espanya, Suïssa i Finlàndia, de backend a front-end i mòbil, i va fundar Bitdesal en 2025.",
       "ramiro": {
         "name": "Ramiro Santamaría",
         "title": "Automatització amb IA i IT",
@@ -274,7 +274,7 @@ export const localeVa = {
       "role": "Caye Ruiz · Software i Enginyeria amb IA"
     },
     "stats": {
-      "line": "20 anys · 99,9% sense fallades · versions mensuals durant 7 anys · 30+ desenvolupadors formats · 5 països"
+      "line": "Enginyer superior en Informàtica · 20 anys · backend, front-end i mòbil · 30+ desenvolupadors formats · 5 països"
     },
     "caye": {
       "androidConsultingBefore": "Hui oferisc aqueix criteri a empreses a Espanya amb la",
@@ -490,7 +490,7 @@ export const localeVa = {
     },
     "education": {
       "title": "Formació",
-      "degree": "Enginyeria Informàtica (Enginyeria del Programari)",
+      "degree": "Enginyeria Superior en Informàtica (Enginyeria del Programari)",
       "institution": "Universitat Alfons X el Savi — Villanueva de la Cañada, Espanya",
       "dates": "2000 – 2006"
     },

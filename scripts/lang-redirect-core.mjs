@@ -32,9 +32,17 @@ const ES_ONLY_FALLBACK = {
 	'automatizacion-procesos-ia': 'consultoria-ia',
 	'agentes-ia-empresas': 'consultoria-ia',
 	'consultoria-ia-alicante-elche': 'consultoria-ia',
+	'consultoria-ia-elche': 'consultoria-ia',
+};
+
+/** Keep in sync with PARTIAL_LOCALE_SLUGS in src/i18n/localizedRoutes.ts. */
+const PARTIAL_LOCALES = {
+	'consultoria-ia-elche': ['es', 'en', 'va'],
 };
 
 export function resolveLocalizedSlug(slug, lang) {
+	const partial = PARTIAL_LOCALES[slug];
+	if (partial && partial.includes(lang)) return slug;
 	if (lang !== 'es' && ES_ONLY_FALLBACK[slug]) {
 		return resolveLocalizedSlug(ES_ONLY_FALLBACK[slug], lang);
 	}
