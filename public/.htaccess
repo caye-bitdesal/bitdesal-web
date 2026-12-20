@@ -780,7 +780,7 @@ RewriteRule ^fi/consultoria-ia-alicante-elche/?$ /va/consultoria-ia/ [R=301,L,QS
 
 RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$) [NC]
 
-RewriteRule ^consultoria-ia-elche/?$ /en/consultoria-ia/ [R=301,L,QSD]
+RewriteRule ^consultoria-ia-elche/?$ /en/consultoria-ia-elche/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=fi(&|$) [NC]
 
@@ -788,11 +788,7 @@ RewriteRule ^consultoria-ia-elche/?$ /fi/consultoria-ia/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=va(&|$) [NC]
 
-RewriteRule ^consultoria-ia-elche/?$ /va/consultoria-ia/ [R=301,L,QSD]
-
-RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$) [NC]
-
-RewriteRule ^en/consultoria-ia-elche/?$ /en/consultoria-ia/ [R=301,L,QSD]
+RewriteRule ^consultoria-ia-elche/?$ /va/consultoria-ia-elche/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=es(&|$) [NC]
 
@@ -804,11 +800,11 @@ RewriteRule ^en/consultoria-ia-elche/?$ /fi/consultoria-ia/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=va(&|$) [NC]
 
-RewriteRule ^en/consultoria-ia-elche/?$ /va/consultoria-ia/ [R=301,L,QSD]
+RewriteRule ^en/consultoria-ia-elche/?$ /va/consultoria-ia-elche/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$) [NC]
 
-RewriteRule ^fi/consultoria-ia-elche/?$ /en/consultoria-ia/ [R=301,L,QSD]
+RewriteRule ^fi/consultoria-ia-elche/?$ /en/consultoria-ia-elche/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=es(&|$) [NC]
 
@@ -820,7 +816,7 @@ RewriteRule ^fi/consultoria-ia-elche/?$ /fi/consultoria-ia/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=va(&|$) [NC]
 
-RewriteRule ^fi/consultoria-ia-elche/?$ /va/consultoria-ia/ [R=301,L,QSD]
+RewriteRule ^fi/consultoria-ia-elche/?$ /va/consultoria-ia-elche/ [R=301,L,QSD]
 
 RewriteCond %{QUERY_STRING} (^|&)lang=en(&|$) [NC]
 

@@ -140,9 +140,9 @@ const seoByPage: Record<PageSeoId, Record<Language, SeoEntry>> = {
 				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
 		},
 		en: {
-			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',
+			title: 'AI consulting in Elche for small businesses, fixed price · Bitdesal',
 			description:
-				'Consultoría de IA con sede en Elche: automatizamos pedidos, presupuestos, citas y papeleo. Precios publicados y primera reunión gratis en tu empresa.',
+				'AI consultancy based in Elche: we automate orders, quotes, appointments and paperwork. Published prices and a free first meeting at your premises.',
 		},
 		fi: {
 			title: 'Consultoría de IA en Elche para pymes, con precio cerrado · Bitdesal',

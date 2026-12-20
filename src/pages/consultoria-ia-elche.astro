@@ -3,11 +3,18 @@ import CtaSection from '../components/CtaSection.astro';
 import FaqSection from '../components/FaqSection.astro';
 import Layout from '../layouts/Layout.astro';
 import '../styles/blog-feature.css';
-import { localElchePage as copy } from '../i18n/content/local-elche.es';
+import { localElchePage } from '../i18n/content/local-elche.es';
+import { localElchePageEn } from '../i18n/content/local-elche.en';
+import { localElchePageVa } from '../i18n/content/local-elche.va';
+import { useI18n } from '../i18n/useI18n';
+import { localeHref } from '../i18n/localizedRoutes';
+import { sitePath } from '../data/siteNav';
 import { BOOKING_URL, CONTACT_EMAIL, CONTACT_PHONE_E164, SITE_ORIGIN } from '../data/siteConstants';
 import { CAYE_ID, ORG_ID } from '../data/siteJsonLd';
 
-const canonical = new URL('/consultoria-ia-elche/', SITE_ORIGIN).href;
+const { lang } = useI18n(Astro);
+const copy = lang === 'va' ? localElchePageVa : lang === 'en' ? localElchePageEn : localElchePage;
+const canonical = new URL(localeHref('consultoria-ia-elche', lang), SITE_ORIGIN).href;
 
 // TODO(caye): sin geo ni Google Business Profile hasta confirmarlos (igual que en /consultoria-ia-alicante-elche/).
 // TODO(caye): no se nombran clientes de Elche a propósito. Añadir caso y testimonios cuando haya permiso.
@@ -15,7 +22,7 @@ const canonical = new URL('/consultoria-ia-elche/', SITE_ORIGIN).href;
 const localJsonLd = {
 	'@type': 'ProfessionalService',
 	'@id': `${canonical}#local`,
-	name: 'Bitdesal · Consultoría de IA en Elche',
+	name: copy.schema.name,
 	description: copy.hero.summary,
 	url: canonical,
 	image: `${SITE_ORIGIN}/logo.png`,
@@ -26,36 +33,30 @@ const localJsonLd = {
 	priceRange: '€€',
 	address: {
 		'@type': 'PostalAddress',
-		addressLocality: 'Elche',
-		addressRegion: 'Alicante',
+		addressLocality: copy.schema.city,
+		addressRegion: copy.schema.region,
 		addressCountry: 'ES',
 	},
-	areaServed: [
-		{ '@type': 'City', name: 'Elche', sameAs: 'https://es.wikipedia.org/wiki/Elche' },
-		{ '@type': 'City', name: 'Crevillent', sameAs: 'https://es.wikipedia.org/wiki/Crevillente' },
-		{ '@type': 'City', name: 'Santa Pola', sameAs: 'https://es.wikipedia.org/wiki/Santa_Pola' },
-		{ '@type': 'City', name: 'Aspe', sameAs: 'https://es.wikipedia.org/wiki/Aspe' },
-		{ '@type': 'AdministrativeArea', name: 'Bajo Vinalopó', sameAs: 'https://es.wikipedia.org/wiki/Bajo_Vinalop%C3%B3' },
-	],
+	areaServed: copy.schema.areaServed.map(({ type, ...place }) => ({ '@type': type, ...place })),
 	knowsAbout: ['consultoría de IA', 'automatización de procesos con IA', 'agentes de IA'],
 	makesOffer: [
 		{
 			'@type': 'Offer',
-			name: 'Estudio de procesos',
+			name: copy.schema.offers.study,
 			price: '350',
 			priceCurrency: 'EUR',
-			itemOffered: { '@type': 'Service', name: 'Consultoría de IA: estudio de procesos', areaServed: 'Elche' },
+			itemOffered: { '@type': 'Service', name: copy.schema.offers.studyService, areaServed: copy.schema.city },
 		},
 		{
 			'@type': 'Offer',
-			name: 'Automatización exprés con IA',
+			name: copy.schema.offers.express,
 			priceSpecification: {
 				'@type': 'PriceSpecification',
 				minPrice: '1400',
 				maxPrice: '2250',
 				priceCurrency: 'EUR',
 			},
-			itemOffered: { '@type': 'Service', name: 'Automatización de procesos con IA', areaServed: 'Elche' },
+			itemOffered: { '@type': 'Service', name: copy.schema.offers.expressService, areaServed: copy.schema.city },
 		},
 	],
 };
@@ -65,7 +66,7 @@ const faqItems = Object.values(copy.faq)
 	.map((item) => ({ question: item.q, answer: item.a }));
 ---
 
-<Layout seo="localElcheCity" alternates={['es']} breadcrumbLabel="Elche" jsonLd={[localJsonLd]}>
+<Layout seo="localElcheCity" alternates={['es', 'en', 'va']} breadcrumbLabel={copy.breadcrumb} jsonLd={[localJsonLd]}>
 <div class="bf-article elche-landing">
 	<section class="page-hero bg-gradient-to-br from-primary to-primary/80 text-white py-16 md:py-24">
 		<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -149,7 +150,7 @@ const faqItems = Object.values(copy.faq)
 				}
 			</div>
 			<p class="mt-10">
-				<a href="/automatizacion-procesos-ia/" class="text-primary font-medium hover:underline">{copy.automate.link}</a>
+				<a href={copy.automate.href} class="text-primary font-medium hover:underline">{copy.automate.link}</a>
 			</p>
 		</div>
 	</section>
@@ -185,7 +186,7 @@ const faqItems = Object.values(copy.faq)
 				<p class="bf-idea-text">{copy.prices.idea}</p>
 			</div>
 			<p>
-				<a href="/casos-y-precios/#ia" class="text-primary font-medium hover:underline">{copy.prices.link}</a>
+				<a href={`${sitePath('/casos-y-precios', lang)}#ia`} class="text-primary font-medium hover:underline">{copy.prices.link}</a>
 			</p>
 		</div>
 	</section>
@@ -206,7 +207,7 @@ const faqItems = Object.values(copy.faq)
 				</div>
 			</div>
 			<p>
-				<a href="/agentes-ia-empresas/" class="text-primary font-medium hover:underline">{copy.data.link}</a>
+				<a href={copy.data.href} class="text-primary font-medium hover:underline">{copy.data.link}</a>
 			</p>
 		</div>
 	</section>
@@ -216,7 +217,7 @@ const faqItems = Object.values(copy.faq)
 			<h2 class="text-3xl md:text-4xl text-foreground">{copy.team.title}</h2>
 			<p>{copy.team.p1}</p>
 			<p>{copy.team.p2}</p>
-			<p><a href="/nosotros/" class="text-primary font-medium hover:underline">{copy.team.link}</a></p>
+			<p><a href={sitePath('/nosotros', lang)} class="text-primary font-medium hover:underline">{copy.team.link}</a></p>
 		</div>
 	</section>
 
@@ -248,7 +249,7 @@ const faqItems = Object.values(copy.faq)
 			<h2 class="text-2xl md:text-3xl text-foreground">{copy.nearby.title}</h2>
 			<p>{copy.nearby.p1}</p>
 			<p>
-				<a href="/consultoria-ia-alicante-elche/" class="text-primary font-medium hover:underline">{copy.nearby.link}</a>
+				<a href={copy.nearby.href} class="text-primary font-medium hover:underline">{copy.nearby.link}</a>
 			</p>
 		</div>
 	</section>

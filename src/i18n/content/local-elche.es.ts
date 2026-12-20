@@ -1,5 +1,24 @@
 /** Spanish copy for /consultoria-ia-elche/. */
 export const localElchePage = {
+	breadcrumb: 'Elche',
+	schema: {
+		name: 'Bitdesal · Consultoría de IA en Elche',
+		city: 'Elche',
+		region: 'Alicante',
+		offers: {
+			study: 'Estudio de procesos',
+			studyService: 'Consultoría de IA: estudio de procesos',
+			express: 'Automatización exprés con IA',
+			expressService: 'Automatización de procesos con IA',
+		},
+		areaServed: [
+			{ type: 'City', name: 'Elche', sameAs: 'https://es.wikipedia.org/wiki/Elche' },
+			{ type: 'City', name: 'Crevillent', sameAs: 'https://es.wikipedia.org/wiki/Crevillente' },
+			{ type: 'City', name: 'Santa Pola', sameAs: 'https://es.wikipedia.org/wiki/Santa_Pola' },
+			{ type: 'City', name: 'Aspe', sameAs: 'https://es.wikipedia.org/wiki/Aspe' },
+			{ type: 'AdministrativeArea', name: 'Bajo Vinalopó', sameAs: 'https://es.wikipedia.org/wiki/Bajo_Vinalop%C3%B3' },
+		],
+	},
 	hero: {
 		badge: 'Consultoría de IA en Elche',
 		h1: 'Consultoría de IA en Elche para pymes, con precio cerrado',
@@ -57,6 +76,7 @@ export const localElchePage = {
 			},
 		],
 		link: 'Más sobre automatización de procesos con IA',
+		href: '/automatizacion-procesos-ia/',
 	},
 	prices: {
 		title: 'Cuánto cuesta',
@@ -90,6 +110,7 @@ export const localElchePage = {
 		ownTitle: 'Todo lo que montamos es tuyo',
 		own: ['El código y la documentación.', 'Las cuentas de las herramientas que usemos.', 'Tu equipo, formado para usarlo sin depender de nosotros.'],
 		link: 'Agentes de IA, datos y RGPD',
+		href: '/agentes-ia-empresas/',
 	},
 	team: {
 		title: 'Quién va a ir a tu empresa',
@@ -122,6 +143,7 @@ export const localElchePage = {
 		title: 'También cerca de Elche',
 		p1: 'Trabajamos igual con empresas de Crevillent, Santa Pola, Aspe y el resto del Baix Vinalopó, y con la ciudad de Alicante.',
 		link: 'Consultoría de IA en Alicante y provincia',
+		href: '/consultoria-ia-alicante-elche/',
 	},
 	faq: {
 		title: 'Preguntas frecuentes',

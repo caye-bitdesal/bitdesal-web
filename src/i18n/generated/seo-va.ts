@@ -92,6 +92,10 @@ export const seoVaByPage = {
     "title": "Pàgina no trobada · Bitdesal",
     "description": "La pàgina que busques no existeix."
   },
+  "localElcheCity": {
+    "title": "Consultoria d'IA a Elx per a pimes, amb preu tancat · Bitdesal",
+    "description": "Consultoria d'IA amb seu a Elx: automatitzem comandes, pressupostos, cites i paperassa. Preus publicats i primera reunió gratis a la teua empresa."
+  },
   "cayeProfile": {
     "title": "Caye Ruiz, fundador i consultor Android i IA · Bitdesal",
     "description": "Perfil de Caye Ruiz: enginyer superior en Informàtica i fundador de Bitdesal. 20 anys en programari, de backend a front-end i mòbil, i consultoria d'IA."
