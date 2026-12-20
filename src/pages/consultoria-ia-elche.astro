@@ -107,10 +107,26 @@ const faqItems = Object.values(copy.faq)
 	</section>
 
 	<section class="py-16 md:py-24 bg-white">
-		<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-lg text-foreground/80 leading-relaxed">
-			<h2 class="text-3xl md:text-4xl text-foreground">{copy.city.title}</h2>
-			<p>{copy.city.p1}</p>
-			<p>{copy.city.p2}</p>
+		<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-10 md:grid-cols-2 md:items-center">
+			<div class="space-y-6 text-lg text-foreground/80 leading-relaxed">
+				<h2 class="text-3xl md:text-4xl text-foreground">{copy.city.title}</h2>
+				<p>{copy.city.p1}</p>
+				<p>{copy.city.p2}</p>
+			</div>
+			<figure>
+				<img
+					src="/images/elche/torre-de-vaillo-hort-dels-pontos-1200.webp"
+					srcset="/images/elche/torre-de-vaillo-hort-dels-pontos-800.webp 800w, /images/elche/torre-de-vaillo-hort-dels-pontos-1200.webp 1200w"
+					sizes="(min-width: 768px) 560px, 100vw"
+					width="1200"
+					height="725"
+					alt={copy.city.imageAlt}
+					loading="lazy"
+					decoding="async"
+					class="w-full h-auto rounded-2xl shadow-sm"
+				/>
+				<figcaption class="mt-3 text-sm text-foreground/60">{copy.city.imageCaption}</figcaption>
+			</figure>
 		</div>
 	</section>
 

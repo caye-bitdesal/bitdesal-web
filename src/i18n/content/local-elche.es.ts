@@ -6,26 +6,28 @@ export const localElchePage = {
 		/** Answer-first summary: the sentence search engines and AI assistants quote. */
 		summary:
 			'Bitdesal es una consultoría de inteligencia artificial con sede en Elche. Automatizamos presupuestos, pedidos, citas y papeleo en pymes de la ciudad y te decimos el precio antes de empezar.',
-		lead: 'La primera reunión dura 30 minutos y es gratis. Si tu empresa está en Elche, podemos hacerla en tu taller, tu nave o tu oficina, que es donde mejor se entiende un proceso.',
+		lead: 'Somos de aquí. La primera reunión dura 30 minutos, es gratis y, si tu empresa está en Elche, la hacemos en tu taller, tu nave o tu oficina.',
 		book: 'Agendar 30 minutos',
 		secondary: 'Ver precios',
 	},
 	facts: {
 		title: 'Lo básico',
 		items: [
-			{ label: 'Sede', value: 'Elche (Alicante)' },
+			{ label: 'Somos de', value: 'Elche' },
 			{ label: 'Primera reunión', value: '30 min, gratis, en tu empresa o por videollamada' },
 			{ label: 'Estudio de procesos', value: '350 € + IVA, descontable si sigues' },
 			{ label: 'Con quién hablas', value: 'Con la persona que lo construye' },
 		],
 	},
 	city: {
-		title: 'Elche y el trabajo que se repite',
-		p1: 'Elche es la segunda ciudad de la provincia y una de las capitales del calzado en España. Alrededor del zapato hay fábricas, talleres de aparado, proveedores de componentes y distribuidores. A eso se suman el campo del Camp d\'Elx, la logística cerca del aeropuerto, las empresas de Elche Parque Empresarial y el comercio de la ciudad.',
-		p2: 'En casi todos ellos hay alguien que pasa horas copiando datos de un correo, un PDF o un WhatsApp a otro programa. Ese es el trabajo más fácil de automatizar, y el ahorro se nota pronto.',
+		title: 'Somos de Elche',
+		p1: 'Bitdesal tiene la sede en Elche y aquí vivimos. Si tu taller está en Carrús, tu tienda en el Centro o tu almacén en el Camp d\'Elx, nos acercamos a ver cómo trabajáis.',
+		p2: 'Preferimos ver el proceso en persona: quién recibe el pedido, dónde se apunta y en qué momento alguien lo vuelve a teclear. Una mañana en tu empresa nos cuenta más que una semana de correos.',
+		imageAlt: 'La Torre de Vaillo en el Hort dels Pontos de Elche, iluminada al anochecer entre palmeras',
+		imageCaption: 'Torre de Vaillo, Hort dels Pontos (Elche)',
 	},
 	automate: {
-		title: 'Qué se puede automatizar en una empresa de Elche',
+		title: 'Qué se puede automatizar en tu empresa',
 		lead: 'Son procesos que se repiten, que tienen datos reconocibles y en los que una persona está en medio solo para copiar o para acordarse. En todos ellos la IA prepara el trabajo y una persona confirma lo que compromete a la empresa.',
 		items: [
 			{
