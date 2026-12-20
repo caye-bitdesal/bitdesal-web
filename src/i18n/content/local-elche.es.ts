@@ -22,7 +22,8 @@ export const localElchePage = {
 	city: {
 		title: 'Somos de Elche',
 		p1: 'Bitdesal tiene la sede en Elche y aquí vivimos. Si tu taller está en Carrús, tu tienda en el Centro, tu almacén en Torrellano o tu faena en el Camp d\'Elx, nos acercamos a ver cómo trabajáis.',
-		p2: 'Preferimos ver el proceso en persona: quién recibe el pedido, dónde se apunta y en qué momento alguien lo vuelve a teclear. Una mañana en tu empresa nos cuenta más que una semana de correos.',
+		p2: 'Preferimos ver el proceso en persona: quién recibe el pedido, dónde se apunta y en qué momento alguien lo vuelve a teclear.',
+		quote: 'Una mañana en tu empresa nos cuenta más que una semana de correos.',
 		imageAlt: 'La Torre de Vaillo de Elche, iluminada al anochecer entre palmeras',
 		imageCaption: 'Torre de Vaillo (Elche)',
 	},
@@ -72,16 +73,22 @@ export const localElchePage = {
 			{ item: 'Soporte', price: 'Desde 175 €/mes + IVA', note: 'Bolsa de horas, sin permanencia' },
 		],
 		headers: { item: 'Qué', price: 'Precio', note: 'Detalle' },
+		ideaLabel: 'Para no arriesgar',
+		idea: 'Empieza por el estudio de procesos. Si en los 30 días siguientes contratas la implementación, esos 350 € se descuentan enteros.',
 		link: 'Ver casos y precios',
 	},
 	data: {
 		title: 'Tus datos se quedan bajo control',
-		items: [
-			'Antes de conectar nada te decimos qué datos salen, a qué servicio y con qué contrato.',
+		howLabel: 'Cómo los tratamos',
+		howTitle: 'Antes de conectar nada, te lo explicamos',
+		how: [
+			'Te decimos qué datos salen, a qué servicio y con qué contrato.',
 			'Usamos herramientas que permiten un tratamiento acorde al RGPD.',
 			'No usamos los documentos de tus clientes para entrenar un modelo público.',
-			'El código, la documentación y las cuentas de las herramientas quedan a nombre de tu empresa.',
 		],
+		ownLabel: 'Qué queda a tu nombre',
+		ownTitle: 'Todo lo que montamos es tuyo',
+		own: ['El código y la documentación.', 'Las cuentas de las herramientas que usemos.', 'Tu equipo, formado para usarlo sin depender de nosotros.'],
 		link: 'Agentes de IA, datos y RGPD',
 	},
 	team: {
