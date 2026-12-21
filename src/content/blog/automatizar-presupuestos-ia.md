@@ -87,6 +87,8 @@ Un seguimiento bien montado hace esto:
 
 **Ejemplo:** tres días después del envío, un mensaje tipo «¿Os encaja el presupuesto o queréis ajustar algo?». A los diez días, otro si sigue abierto y vosotros lo habéis marcado como «seguir». Si el cliente contesta, el sistema lo apunta y no manda más.
 
+Cuando el trabajo ya está hecho, el mismo recorrido sigue con el parte firmado en el móvil: lo contamos en [partes de trabajo digitales](/blog/partes-de-trabajo-digitales/).
+
 El seguimiento se puede montar junto con la generación del presupuesto o en una segunda fase. En el estudio decidimos si compensa hacerlo a la vez o primero arreglar solo el borrador.
 
 <h2 id="errores" class="bf-section-heading">
