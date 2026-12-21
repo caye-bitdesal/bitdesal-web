@@ -1,6 +1,6 @@
 ---
-title: 'Paljonko tekoälyn käyttöönotto yrityksessä maksaa: hinnat'
-description: 'Tekoälyn käyttöönoton hinta: prosessitutkimus 350 €, pika-automaatio 1 400–2 250 €, räätälöity 3 500 € alkaen. Katso kannattaako ja varaa ilmainen 30 min.'
+title: 'Tekoälyratkaisun käyttöönotto yritykselle: mitä se maksaa?'
+description: 'Mitä tekoälyratkaisun käyttöönotto yritykselle yleensä maksaa: kiinteät hinnat, mihin raha menee ja milloin se ei kannata. Varaa ilmainen 30 min.'
 pubDate: 2026-11-25
 audience: business
 author: caye
@@ -13,7 +13,7 @@ tags:
 keyword: 'paljonko tekoälyn käyttöönotto yrityksessä maksaa'
 heroImage: /images/blog/cuanto-cuesta-implementar-ia-empresa/hero.jpg
 ogImage: /images/blog/cuanto-cuesta-implementar-ia-empresa/hero.jpg
-titleHighlight: 'hinnat'
+titleHighlight: 'mitä se maksaa?'
 subtitle: 'Mitä todella veloitamme, mikä nostaa hinnan ja miten tarkistat kannattaako ennen päätöstä.'
 faq:
   - q: 'Paljonko tekoälyn käyttöönotto yrityksessä maksaa aluksi?'
