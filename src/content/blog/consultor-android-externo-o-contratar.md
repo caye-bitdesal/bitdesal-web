@@ -10,6 +10,8 @@ tags:
   - consultoria
   - desarrollo
 keyword: 'consultor Android externo'
+heroImage: /images/blog/consultor-android-externo-o-contratar/hero.jpg
+ogImage: /images/blog/consultor-android-externo-o-contratar/hero.jpg
 titleHighlight: 'qué compensa a tu empresa'
 subtitle: 'Una comparación honesta entre contratar a una persona para vuestra app Android y trabajar con alguien externo, con los costes que no aparecen en la oferta de empleo.'
 faq:

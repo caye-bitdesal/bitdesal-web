@@ -11,6 +11,8 @@ tags:
   - partes-de-trabajo
   - ia
 keyword: 'partes de trabajo digitales'
+heroImage: /images/blog/partes-de-trabajo-digitales/hero.jpg
+ogImage: /images/blog/partes-de-trabajo-digitales/hero.jpg
 titleHighlight: 'del papel al móvil sin errores'
 subtitle: 'Qué debe llevar un parte, cómo se rellena en la obra en dos minutos y cómo llega a la oficina sin que nadie lo vuelva a teclear.'
 faq:
