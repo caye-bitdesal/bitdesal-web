@@ -2,7 +2,7 @@
 title: 'Consultor Android externo o contratar: qué compensa a tu empresa'
 description: 'Consultor Android externo o contratar en plantilla: coste real, tiempos y riesgos para vuestra app. Cuándo compensa cada opción. Agenda 30 min gratis.'
 pubDate: 2026-12-21
-audience: business
+audience: technical
 author: caye
 layout: feature
 tags:
