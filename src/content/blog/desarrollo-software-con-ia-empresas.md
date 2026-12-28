@@ -34,7 +34,7 @@ Nosotros trabajamos así a diario. Por eso, y porque tenemos una formación y ex
   <span class="bf-section-title"><span class="bf-section-lead">¿Qué es desarrollar software</span> <span class="bf-section-accent">con IA?</span></span>
 </h2>
 
-En la práctica hay tres niveles, y conviene saber en cuál trabaja vuestro proveedor:
+Inicialmente había tres niveles, y se definían en función de la capacidad de asistencia:
 
 <div class="bf-triptych">
   <div class="bf-triptych-col">
