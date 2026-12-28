@@ -1,6 +1,6 @@
 ---
-title: "Quant costa implementar IA a l'empresa: preus"
-description: 'Quant costa implementar IA: estudi 350 €, exprés 1.400–2.250 €, a mida des de 3.500 €. Mira si compensa i reserva 30 min gratis.'
+title: "Pressupost per a implementar IA a l'empresa: quant costa"
+description: "Pressupost per a implementar IA a l'empresa: estudi 350 €, exprés 1.400–2.250 €, a mida des de 3.500 €. Mira si compensa i reserva 30 min gratis."
 pubDate: 2026-11-25
 audience: business
 author: caye
@@ -13,7 +13,7 @@ tags:
 keyword: "quant costa implementar IA a l'empresa"
 heroImage: /images/blog/cuanto-cuesta-implementar-ia-empresa/hero.jpg
 ogImage: /images/blog/cuanto-cuesta-implementar-ia-empresa/hero.jpg
-titleHighlight: 'preus'
+titleHighlight: 'quant costa'
 subtitle: 'El que cobrem de veritat, què fa que un encàrrec surti més car i com mirar si et compensa abans de decidir.'
 faq:
   - q: 'Quant costa començar a implementar IA en una empresa?'

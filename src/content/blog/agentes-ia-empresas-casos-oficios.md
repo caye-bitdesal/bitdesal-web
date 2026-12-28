@@ -1,7 +1,8 @@
 ---
-title: 'Agentes de IA para empresas: 6 casos en oficios'
-description: 'Agentes de IA para empresas en oficios: 6 casos concretos, límites de supervisión humana y precios Bitdesal. Comprueba si encaja y agenda 30 min gratis.'
+title: 'Casos de agentes de IA en oficios: 6 ejemplos y sus límites'
+description: 'Casos de agentes de IA en oficios: presupuestos por voz, WhatsApp, partes y seguimiento, con sus límites y quién confirma. Agenda 30 min gratis.'
 pubDate: 2026-11-26
+updatedDate: 2026-12-28
 audience: business
 author: caye
 layout: feature
@@ -11,10 +12,10 @@ tags:
   - automatizacion
   - consultoria
   - oficios
-keyword: 'agentes de IA para empresas'
+keyword: 'casos de agentes de IA'
 heroImage: /images/blog/agentes-ia-empresas-casos-oficios/hero.jpg
 ogImage: /images/blog/agentes-ia-empresas-casos-oficios/hero.jpg
-titleHighlight: '6 casos en oficios'
+titleHighlight: '6 ejemplos y sus límites'
 subtitle: 'Seis situaciones habituales en instalaciones y reformas: qué hace el agente, cuándo se para y qué cuesta, en lenguaje claro.'
 faq:
   - q: '¿Qué es un agente de IA para empresas y en qué se diferencia de un chatbot?'
@@ -29,7 +30,7 @@ faq:
     a: 'Para el día a día, no. Os explicamos los pasos y las cuentas de las herramientas son vuestras. Si queréis ayuda nuestra, hay soporte desde 175 €/mes + IVA, sin permanencia. Si no, nos llamáis cuando haga falta.'
 ---
 
-**Los agentes de IA para empresas** son un programa con un trabajo concreto. Lee lo que entra (mensaje, correo, audio, foto de un albarán), decide el siguiente paso según reglas que dejamos escritas, y actúa o te lo pasa a ti. En fontanería, electricidad, reformas o instalaciones no van a la obra por ti. Os quitan el papeleo: copiar medidas, pedir otra vez las fotos y repetir el mismo presupuesto. En [agentes de IA para empresas](/agentes-ia-empresas/) lo explicamos en resumen; aquí van **seis ejemplos** que vemos a menudo, sin nombres de clientes ni cifras inventadas.
+Estos son **seis casos de agentes de IA en oficios**. Un agente es un programa con un trabajo concreto. Lee lo que entra (mensaje, correo, audio, foto de un albarán), decide el siguiente paso según reglas que dejamos escritas, y actúa o te lo pasa a ti. En fontanería, electricidad, reformas o instalaciones no van a la obra por ti. Os quitan el papeleo: copiar medidas, pedir otra vez las fotos y repetir el mismo presupuesto. Qué son y cómo los montamos lo explicamos en [agentes de IA para empresas](/agentes-ia-empresas/); aquí van seis ejemplos que vemos a menudo, sin nombres de clientes ni cifras inventadas.
 
 El [INE, en su nota de prensa del 22 de octubre de 2026](https://www.ine.es/dyngs/Prensa/es/ETICCE20251T2026.htm), dice que en el primer trimestre de 2026 ya usaba alguna inteligencia artificial el 33,6 % de las empresas de diez o más empleados. Mucha gente pregunta; lo que suele fallar es que la herramienta no encaje con cómo trabajáis de verdad. Un agente ayuda cuando lo que llega es un lío (un audio, un WhatsApp a medias) y lo que necesitáis es un resultado claro (un borrador, una ficha, un aviso), no cuando basta con decir «abrís de 8 a 18».
 
@@ -86,7 +87,7 @@ Hay presupuestos sin respuesta pero abrir WhatsApp da pereza. El agente escribe 
 
 <h3 class="text-xl font-medium text-foreground mt-8 mb-3">5. Parte de trabajo desde el móvil</h3>
 
-**Ejemplo:** tres fotos y un audio desde la furgoneta con lo hecho y el material gastado. El agente ordena eso en los campos que usáis para facturar o para la garantía, y señala lo raro (falta número de serie, horas que no cuadran). En el despacho revisáis antes de cerrar el día. Si el parte es siempre el mismo PDF, puede que baste con automatización y sin agente; eso lo vemos en el estudio.
+**Ejemplo:** tres fotos y un audio desde la furgoneta con lo hecho y el material gastado. El agente ordena eso en los campos que usáis para facturar o para la garantía, y señala lo raro (falta número de serie, horas que no cuadran). En el despacho revisáis antes de cerrar el día. Si el parte es siempre el mismo PDF, puede que baste con automatización y sin agente; eso lo vemos en el estudio. Qué debe llevar un parte y cómo llega a la factura lo contamos en [partes de trabajo digitales](/blog/partes-de-trabajo-digitales/).
 
 <h3 class="text-xl font-medium text-foreground mt-8 mb-3">6. Citas y visitas desde mensajes</h3>
 
