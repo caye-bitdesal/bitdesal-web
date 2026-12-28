@@ -10,6 +10,8 @@ tags:
   - desarrollo
   - ingenieria
 keyword: 'metodologías de programación con IA'
+heroImage: /images/blog/metodologias-programacion-con-ia/hero.jpg
+ogImage: /images/blog/metodologias-programacion-con-ia/hero.jpg
 titleHighlight: 'cuáles existen y cuál usamos'
 subtitle: 'En dos años se ha pasado del «pídeselo a la IA y a ver qué sale» a métodos con nombre propio. Estos son los que importan hoy y la mezcla que usamos en Bitdesal.'
 faq:

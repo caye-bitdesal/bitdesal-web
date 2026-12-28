@@ -32,9 +32,13 @@ const ES_ONLY_BLOG_SLUGS = new Set<string>([
 	'verifactu-instaladores',
 	'partes-de-trabajo-digitales',
 	'consultor-android-externo-o-contratar',
-	'metodologias-programacion-con-ia',
-	'auditoria-codigo-app',
 ]);
+
+/** Articles translated to some locales only (no FI file). Hreflang and the language switcher list only these. */
+const PARTIAL_LOCALE_BLOG_SLUGS: Record<string, Language[]> = {
+	'metodologias-programacion-con-ia': ['es', 'en', 'va'],
+	'auditoria-codigo-app': ['es', 'en', 'va'],
+};
 
 /** Pages without a localized version only list themselves in hreflang / sitemap alternates. */
 const ES_ONLY_SLUGS = new Set([
@@ -55,6 +59,7 @@ export function alternatesForPathname(pathname: string): Language[] {
 	if (slug.startsWith('blog/')) {
 		const id = slug.slice('blog/'.length);
 		if (ES_ONLY_BLOG_SLUGS.has(id)) return ['es'];
+		if (PARTIAL_LOCALE_BLOG_SLUGS[id]) return PARTIAL_LOCALE_BLOG_SLUGS[id];
 	}
 	if (ES_ONLY_SLUGS.has(slug)) return ['es'];
 	if (PARTIAL_LOCALE_SLUGS[slug]) return PARTIAL_LOCALE_SLUGS[slug];
