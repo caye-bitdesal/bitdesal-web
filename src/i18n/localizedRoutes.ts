@@ -32,6 +32,8 @@ const ES_ONLY_BLOG_SLUGS = new Set<string>([
 	'verifactu-instaladores',
 	'partes-de-trabajo-digitales',
 	'consultor-android-externo-o-contratar',
+	'desarrollo-software-con-ia-empresas',
+	'auditoria-codigo-app',
 ]);
 
 /** Pages without a localized version only list themselves in hreflang / sitemap alternates. */
