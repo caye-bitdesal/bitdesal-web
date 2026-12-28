@@ -25,7 +25,7 @@ faq:
 
 **El desarrollo de software asistido por IA** es programar con ayuda de asistentes y agentes que escriben código, pruebas y documentación. Para vuestra empresa, eso suele significar plazos más cortos. Pero solo si alguien con experiencia decide cómo se construye, revisa lo que propone la IA y responde del resultado.
 
-Nosotros trabajamos así a diario. Por eso sabemos dónde ahorra tiempo de verdad y dónde es donde más se puede estropear un proyecto.
+Nosotros trabajamos así a diario. Por eso, y porque tenemos una formación y experiencia amplias, sabemos dónde la IA ahorra tiempo de verdad y dónde puede acabar estropeando un proyecto.
 
 <blockquote class="bf-pullquote">La IA escribe deprisa. Lo que decide si el proyecto sale bien sigue siendo lo que no se ve: entender el problema, revisar y probar.</blockquote>
 
