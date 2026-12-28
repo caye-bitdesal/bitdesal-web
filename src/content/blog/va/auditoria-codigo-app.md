@@ -10,6 +10,8 @@ tags:
   - auditoria
   - calidad
 keyword: "auditoria de codi d'aplicacions"
+heroImage: "/images/blog/auditoria-codigo-app/hero.jpg"
+ogImage: "/images/blog/auditoria-codigo-app/hero.jpg"
 titleHighlight: "què revisa i quan demanar-la"
 subtitle: "Què mira una auditoria de codi en una app mòbil, quin informe vos queda a les mans i en quins moments compensa pagar-la."
 faq:
@@ -23,18 +25,18 @@ faq:
     a: "No: els troba i els ordena per impacte. Després els podeu arreglar amb el vostre equip, amb un altre proveïdor o amb nosaltres."
 ---
 
-**Una auditoria de codi d'una aplicació** és una revisió externa de com està feta l'app: la seua arquitectura, la seua estabilitat, la seua seguretat i com es publica. No és una opinió sobre l'estil del codi. És una llista de problemes ordenada pel que vos costen, amb un pla per a resoldre'ls.
+**Una auditoria de codi d'una aplicació** és una revisió externa de com està feta l'app: la seua arquitectura, la seua estabilitat, la seua seguretat i com es publica. El resultat és una llista de problemes ordenada pel que vos costen, amb un pla per a resoldre'ls. L'estil del codi només hi entra si afecta això.
 
-Ens centrem en apps Android, que és on Caye ha treballat durant anys com a Lead Android Developer. Però les preguntes servixen per a qualsevol app mòbil.
+Parlem sobretot d'apps Android, que és on Caye ha treballat durant anys com a Lead Android Developer, encara que quasi tot val per a qualsevol app mòbil.
 
-<blockquote class="bf-pullquote">Una auditoria no vos diu si el codi és bonic. Vos diu què es trencarà primer i quant costarà arreglar-ho.</blockquote>
+<blockquote class="bf-pullquote">La pregunta que respon una auditoria és senzilla: què es trencarà primer i quant costarà arreglar-ho.</blockquote>
 
 <h2 id="que-es" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">01</span>
   <span class="bf-section-title"><span class="bf-section-lead">Què és una auditoria</span> <span class="bf-section-accent">de codi?</span></span>
 </h2>
 
-És llegir el codi i les dades de l'app en producció amb una pregunta concreta: quins riscos té esta aplicació per al negoci? Per això no n'hi ha prou amb mirar el repositori. També mirem com es comporta en els mòbils dels vostres usuaris i com arriba cada versió a la botiga. Un codi ordenat que es penja en la mitat dels mòbils no està bé, i un de lleig que funciona i es publica sense ensurts potser no necessita grans canvis.
+Consistix a llegir el codi i les dades de l'app en producció pensant en quins riscos té per al negoci. Per això, a més del repositori, mirem com es comporta en els mòbils dels vostres usuaris i com arriba cada versió a la botiga. Un codi ordenat que es penja en la mitat dels mòbils no està bé, i un de lleig que funciona i es publica sense ensurts potser no necessita grans canvis.
 
 <div class="bf-highlight">
   Si l'app està en Google Play, la consola ja dona dades objectives. Google considera un <strong>comportament inadequat</strong> un índex d'errors percebuts per l'usuari per damunt de l'1,09 % o d'ANR (l'app deixa de respondre) per damunt del 0,47 %, de mitjana en els últims 28 dies. Per damunt d'eixos llindars, Play pot reduir la visibilitat de l'app i avisar en la seua fitxa (<a href="https://developer.android.com/google/play/vitals">Android vitals</a>).
@@ -64,7 +66,7 @@ Ens centrem en apps Android, que és on Caye ha treballat durant anys com a Lead
   <div class="bf-bento-card bf-bento-card--cream">
     <p class="bf-bento-label">04 · Publicació</p>
     <h3>D'un canvi a la botiga</h3>
-    <p>Proves automàtiques, signatura, versions i requisits de Google Play. Si publicar costa una vesprada, es publica poc i malament.</p>
+    <p>Proves automàtiques, signatura, versions i requisits de Google Play. Quan publicar costa una vesprada, s'acaba publicant poc i amb presses.</p>
   </div>
 </div>
 
@@ -98,15 +100,15 @@ També mirem el rendiment (arrancada, memòria, bateria) i les dependències: bi
   <span class="bf-section-title"><span class="bf-section-lead">Quins problemes apareixen</span> <span class="bf-section-accent">més sovint?</span></span>
 </h2>
 
-No hi ha dues apps iguals, però en Android hi ha patrons que es repetixen molt:
+Cada app és diferent, però en Android ens trobem una vegada i una altra el mateix:
 
-- **Lògica de negoci dins de les pantalles.** Funciona al principi; després, cada canvi trenca alguna cosa en un altre lloc.
-- **Treball pesat en el fil principal.** Llegir dades o cridar el servidor sense moure-ho a segon pla provoca bloquejos (ANR).
-- **Biblioteques sense actualitzar des de fa anys**, que impedixen pujar el nivell d'API que exigix Google Play cada agost.
-- **Claus i adreces de servidors dins del codi**, visibles per a qualsevol que descomprimisca l'app.
-- **Publicació a mà.** Sense proves automàtiques, cada versió depén que algú se'n recorde de tot.
+- Lògica de negoci ficada en les pantalles. Al principi funciona; amb el temps, cada canvi trenca alguna cosa en un altre lloc.
+- Treball pesat en el fil principal: llegir dades o cridar el servidor sense passar-ho a segon pla, que és el que provoca els bloquejos (ANR).
+- Biblioteques sense actualitzar des de fa anys, que impedixen pujar el nivell d'API que Google Play exigix cada agost.
+- Claus i adreces de servidors dins del codi, que pot vore qualsevol que descomprimisca l'app.
+- Publicació a mà i sense proves automàtiques, de manera que cada versió depén que algú se'n recorde de tot.
 
-Cap és greu si es detecta prompte. Tots ixen cars si es descobrixen amb l'app en producció i els usuaris queixant-se.
+Detectat prompte, quasi tot això s'arregla sense drames. El que ix car és descobrir-ho amb l'app en producció i els usuaris queixant-se.
 
 <h2 id="quan" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">05</span>
@@ -152,7 +154,7 @@ Depén de la mida de l'app i de quant d'accés tingam. Treballem a 35 €/h + IV
   <span class="bf-section-title"><span class="bf-section-lead">Què fer després</span> <span class="bf-section-accent">de l'informe?</span></span>
 </h2>
 
-El més habitual és atacar primer el que més afecta els usuaris (errors i bloquejos) i el que impedix publicar (requisits de Google Play, dependències). Després, l'arquitectura, a poc a poc i amb proves. Si no teniu un procés de publicació automàtic, sol ser la millora que més es nota en el dia a dia: ho expliquem en la [guia de CI/CD per a Android](/va/blog/guia-cicd-android-github-actions/).
+Normalment comencem pel que més afecta els usuaris (errors i bloquejos) i pel que impedix publicar (requisits de Google Play, dependències). L'arquitectura ve després, a poc a poc i amb proves. Si no teniu un procés de publicació automàtic, muntar-lo sol ser el que més es nota en el dia a dia: ho expliquem en la [guia de CI/CD per a Android](/va/blog/guia-cicd-android-github-actions/).
 
 <section class="bf-conclusion">
   <div class="bf-conclusion-grid">

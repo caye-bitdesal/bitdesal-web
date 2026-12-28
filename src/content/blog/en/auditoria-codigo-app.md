@@ -10,6 +10,8 @@ tags:
   - auditoria
   - calidad
 keyword: 'application code audit'
+heroImage: /images/blog/auditoria-codigo-app/hero.jpg
+ogImage: /images/blog/auditoria-codigo-app/hero.jpg
 titleHighlight: 'what it checks and when to ask for one'
 subtitle: 'What a code audit looks at in a mobile app, what report you are left holding and when it is worth paying for.'
 faq:
@@ -23,18 +25,18 @@ faq:
     a: 'No: it finds them and ranks them by impact. Afterwards you can fix them with your own team, another provider or us.'
 ---
 
-**An application code audit** is an external review of how the app is built: its architecture, stability, security and how it is released. It is not an opinion on code style. It is a list of problems ranked by what they cost you, with a plan to solve them.
+**An application code audit** is an external review of how the app is built: its architecture, stability, security and how it is released. What you get is a list of problems ranked by what they cost you, with a plan to solve them. Code style only comes into it when it affects that.
 
-We focus on Android apps, which is where Caye spent years working as a Lead Android Developer. But the questions apply to any mobile app.
+We talk mostly about Android apps, which is where Caye spent years working as a Lead Android Developer, although nearly all of it applies to any mobile app.
 
-<blockquote class="bf-pullquote">An audit does not tell you whether the code is pretty. It tells you what will break first and how much it will cost to fix.</blockquote>
+<blockquote class="bf-pullquote">An audit answers a simple question: what will break first, and how much will it cost to fix?</blockquote>
 
 <h2 id="what-is-it" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">01</span>
   <span class="bf-section-title"><span class="bf-section-lead">What is a</span> <span class="bf-section-accent">code audit?</span></span>
 </h2>
 
-It means reading the code and the production data with one concrete question: what risks does this app pose for the business? That is why looking at the repository is not enough. We also look at how it behaves on your users' phones and how each version reaches the store. Tidy code that crashes on half the phones is not fine, and ugly code that works and ships without scares may not need big changes.
+It means reading the code and the production data with the business risks in mind. So besides the repository, we look at how it behaves on your users' phones and how each version reaches the store. Tidy code that crashes on half the phones is not fine, and ugly code that works and ships without scares may not need big changes.
 
 <div class="bf-highlight">
   If the app is on Google Play, the console already gives objective data. Google treats a user-perceived crash rate above 1.09 % or an ANR rate (the app stops responding) above 0.47 %, averaged over the last 28 days, as <strong>bad behaviour</strong>. Above those thresholds, Play may reduce the app's visibility and show a warning on its listing (<a href="https://developer.android.com/google/play/vitals">Android vitals</a>).
@@ -64,7 +66,7 @@ It means reading the code and the production data with one concrete question: wh
   <div class="bf-bento-card bf-bento-card--cream">
     <p class="bf-bento-label">04 · Release</p>
     <h3>From a change to the store</h3>
-    <p>Automated tests, signing, versioning and Google Play requirements. If releasing takes an afternoon, you release rarely and badly.</p>
+    <p>Automated tests, signing, versioning and Google Play requirements. When a release takes an afternoon, you end up releasing rarely and in a rush.</p>
   </div>
 </div>
 
@@ -98,15 +100,15 @@ We also look at performance (startup, memory, battery) and dependencies: old or 
   <span class="bf-section-title"><span class="bf-section-lead">Which problems show up</span> <span class="bf-section-accent">most often?</span></span>
 </h2>
 
-No two apps are the same, but on Android some patterns repeat a lot:
+Every app is different, but on Android we keep running into the same things:
 
-- **Business logic inside the screens.** It works at first; later, every change breaks something somewhere else.
-- **Heavy work on the main thread.** Reading data or calling the server without moving it to the background causes freezes (ANRs).
-- **Libraries not updated for years**, which prevent raising the target API level that Google Play requires every August.
-- **Keys and server addresses inside the code**, visible to anyone who unpacks the app.
-- **Manual releases.** Without automated tests, every version depends on someone remembering everything.
+- Business logic stuffed into the screens. It works at first; over time, every change breaks something somewhere else.
+- Heavy work on the main thread: reading data or calling the server without moving it to the background, which is what causes freezes (ANRs).
+- Libraries not updated for years, which block raising the target API level that Google Play requires every August.
+- Keys and server addresses inside the code, where anyone who unpacks the app can see them.
+- Manual releases with no automated tests, so every version depends on someone remembering everything.
 
-None of them is serious if caught early. All of them are expensive if discovered with the app in production and users complaining.
+Caught early, most of this is easy to fix. The expensive part is finding it with the app in production and users complaining.
 
 <h2 id="when" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">05</span>
@@ -152,7 +154,7 @@ It depends on the size of the app and how much access we get. Our reference rate
   <span class="bf-section-title"><span class="bf-section-lead">What to do after</span> <span class="bf-section-accent">the report?</span></span>
 </h2>
 
-The usual approach is to tackle first what affects users most (crashes and freezes) and what blocks releases (Google Play requirements, dependencies). Then the architecture, step by step and with tests. If you do not have an automated release process, that is usually the improvement you notice most day to day: we explain it in the [Android CI/CD guide](/en/blog/guia-cicd-android-github-actions/).
+We usually start with what affects users most (crashes and freezes) and what blocks releases (Google Play requirements, dependencies). The architecture comes later, step by step and with tests. If you do not have an automated release process, setting one up is usually what you notice most day to day: we explain it in the [Android CI/CD guide](/en/blog/guia-cicd-android-github-actions/).
 
 <section class="bf-conclusion">
   <div class="bf-conclusion-grid">

@@ -10,6 +10,8 @@ tags:
   - auditoria
   - calidad
 keyword: 'auditoría de código de aplicaciones'
+heroImage: /images/blog/auditoria-codigo-app/hero.jpg
+ogImage: /images/blog/auditoria-codigo-app/hero.jpg
 titleHighlight: 'qué revisa y cuándo pedirla'
 subtitle: 'Qué mira una auditoría de código en una app móvil, qué informe os queda en la mano y en qué momentos compensa pagarla.'
 faq:
@@ -23,18 +25,18 @@ faq:
     a: 'No: los encuentra y los ordena por impacto. Después podéis arreglarlos con vuestro equipo, con otro proveedor o con nosotros.'
 ---
 
-**Una auditoría de código de una aplicación** es una revisión externa de cómo está hecha la app: su arquitectura, su estabilidad, su seguridad y cómo se publica. No es una opinión sobre el estilo del código. Es una lista de problemas ordenada por lo que os cuestan, con un plan para resolverlos.
+**Una auditoría de código de una aplicación** es una revisión externa de cómo está hecha la app: su arquitectura, su estabilidad, su seguridad y cómo se publica. El resultado es una lista de problemas ordenada por lo que os cuestan, con un plan para resolverlos. El estilo del código solo entra si afecta a eso.
 
-Nos centramos en apps Android, que es donde Caye ha trabajado durante años como Lead Android Developer. Pero las preguntas sirven para cualquier app móvil.
+Hablamos sobre todo de apps Android, que es donde Caye ha trabajado durante años como Lead Android Developer, aunque casi todo vale para cualquier app móvil.
 
-<blockquote class="bf-pullquote">Una auditoría no os dice si el código es bonito. Os dice qué se va a romper primero y cuánto costará arreglarlo.</blockquote>
+<blockquote class="bf-pullquote">La pregunta que responde una auditoría es sencilla: qué se va a romper primero y cuánto costará arreglarlo.</blockquote>
 
 <h2 id="que-es" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">01</span>
   <span class="bf-section-title"><span class="bf-section-lead">¿Qué es una auditoría</span> <span class="bf-section-accent">de código?</span></span>
 </h2>
 
-Es leer el código y los datos de la app en producción con una pregunta concreta: ¿qué riesgos tiene esta aplicación para el negocio? Por eso no basta con mirar el repositorio. También miramos cómo se comporta en los móviles de vuestros usuarios y cómo llega cada versión a la tienda. Un código ordenado que se cuelga en la mitad de los móviles no está bien, y uno feo que funciona y se publica sin sustos quizá no necesite grandes cambios.
+Consiste en leer el código y los datos de la app en producción pensando en qué riesgos tiene para el negocio. Por eso, además del repositorio, miramos cómo se comporta en los móviles de vuestros usuarios y cómo llega cada versión a la tienda. Un código ordenado que se cuelga en la mitad de los móviles no está bien, y uno feo que funciona y se publica sin sustos quizá no necesite grandes cambios.
 
 <div class="bf-highlight">
   Si la app está en Google Play, la consola ya da datos objetivos. Google considera un <strong>comportamiento inadecuado</strong> un índice de fallos percibidos por el usuario por encima del 1,09 % o de ANR (la app deja de responder) por encima del 0,47 %, de media en los últimos 28 días. Por encima de esos umbrales, Play puede reducir la visibilidad de la app y avisar en su ficha (<a href="https://developer.android.com/google/play/vitals">Android vitals</a>).
@@ -64,7 +66,7 @@ Es leer el código y los datos de la app en producción con una pregunta concret
   <div class="bf-bento-card bf-bento-card--cream">
     <p class="bf-bento-label">04 · Publicación</p>
     <h3>De un cambio a la tienda</h3>
-    <p>Pruebas automáticas, firma, versiones y requisitos de Google Play. Si publicar cuesta una tarde, se publica poco y mal.</p>
+    <p>Pruebas automáticas, firma, versiones y requisitos de Google Play. Cuando publicar cuesta una tarde, se acaba publicando poco y con prisas.</p>
   </div>
 </div>
 
@@ -98,15 +100,15 @@ También miramos el rendimiento (arranque, memoria, batería) y las dependencias
   <span class="bf-section-title"><span class="bf-section-lead">¿Qué problemas aparecen</span> <span class="bf-section-accent">más a menudo?</span></span>
 </h2>
 
-No hay dos apps iguales, pero en Android hay patrones que se repiten mucho:
+Cada app es distinta, pero en Android nos encontramos una y otra vez con lo mismo:
 
-- **Lógica de negocio dentro de las pantallas.** Funciona al principio; después, cada cambio rompe algo en otro sitio.
-- **Trabajo pesado en el hilo principal.** Leer datos o llamar al servidor sin moverlo a segundo plano provoca bloqueos (ANR).
-- **Librerías sin actualizar desde hace años**, que impiden subir el nivel de API que exige Google Play cada agosto.
-- **Claves y direcciones de servidores dentro del código**, visibles para cualquiera que descomprima la app.
-- **Publicación a mano.** Sin pruebas automáticas, cada versión depende de que alguien se acuerde de todo.
+- Lógica de negocio metida en las pantallas. Al principio funciona; con el tiempo, cada cambio rompe algo en otro sitio.
+- Trabajo pesado en el hilo principal: leer datos o llamar al servidor sin pasarlo a segundo plano, que es lo que provoca los bloqueos (ANR).
+- Librerías sin actualizar desde hace años, que impiden subir el nivel de API que Google Play exige cada agosto.
+- Claves y direcciones de servidores dentro del código, que puede ver cualquiera que descomprima la app.
+- Publicación a mano y sin pruebas automáticas, de modo que cada versión depende de que alguien se acuerde de todo.
 
-Ninguno es grave si se detecta pronto. Todos salen caros si se descubren con la app en producción y los usuarios quejándose.
+Detectado pronto, casi todo esto se arregla sin drama. Lo caro es descubrirlo con la app en producción y los usuarios quejándose.
 
 <h2 id="cuando" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">05</span>
@@ -152,7 +154,7 @@ Depende del tamaño de la app y de cuánto acceso tengamos. Trabajamos a 35 €/
   <span class="bf-section-title"><span class="bf-section-lead">¿Qué hacer después</span> <span class="bf-section-accent">del informe?</span></span>
 </h2>
 
-Lo habitual es atacar primero lo que más afecta a los usuarios (fallos y bloqueos) y lo que impide publicar (requisitos de Google Play, dependencias). Después, la arquitectura, poco a poco y con pruebas. Si no tenéis un proceso de publicación automático, suele ser la mejora que más se nota en el día a día: lo explicamos en la [guía de CI/CD para Android](/blog/guia-cicd-android-github-actions/).
+Normalmente empezamos por lo que más afecta a los usuarios (fallos y bloqueos) y por lo que impide publicar (requisitos de Google Play, dependencias). La arquitectura viene después, poco a poco y con pruebas. Si no tenéis un proceso de publicación automático, montarlo suele ser lo que más se nota en el día a día: lo explicamos en la [guía de CI/CD para Android](/blog/guia-cicd-android-github-actions/).
 
 <section class="bf-conclusion">
   <div class="bf-conclusion-grid">

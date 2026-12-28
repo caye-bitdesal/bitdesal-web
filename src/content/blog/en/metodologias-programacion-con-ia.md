@@ -56,7 +56,7 @@ At first there were three levels, defined by how much the AI could assist:
   </div>
 </div>
 
-With agents, the question stopped being "how much does the AI help" and became "how do we organise the work with it". In February 2026, Andrej Karpathy, who coined the term *vibe coding*, proposed calling the professional way of doing it **agentic engineering**: people barely write code, they direct and supervise agents, and that takes skill and discipline ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). The methodologies below are different ways of putting that idea into practice.
+With agents, the challenge became how to organise the work with the AI. In February 2026, Andrej Karpathy, who coined the term *vibe coding*, proposed calling the professional way of doing it **agentic engineering**: people barely write code, they direct and supervise agents, and that takes skill and discipline ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). The methodologies below are different ways of putting that idea into practice.
 
 <h2 id="methodologies" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">02</span>
@@ -103,13 +103,13 @@ We focus on the six most cited. A good comparison of most of them is [this analy
   <span class="bf-section-title"><span class="bf-section-lead">Why is a specification</span> <span class="bf-section-accent">not enough on its own?</span></span>
 </h2>
 
-SDD is today the most serious bet for professional projects, and it is our foundation. But it has known limits. Birgitta Böckeler, from Thoughtworks, tried Kiro, spec-kit and Tessl and identified three degrees: the spec used for one task and then forgotten, the spec kept alongside the code, and the spec that replaces the code ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
+For professional projects, SDD is the most solid option today and it is our foundation, although it has known limits. Birgitta Böckeler, from Thoughtworks, tried Kiro, spec-kit and Tessl and identified three degrees: the spec used for one task and then forgotten, the spec kept alongside the code, and the spec that replaces the code ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
 
 <div class="bf-highlight">
   Her findings: for a small bug, one tool generated <strong>four user stories with 16 acceptance criteria</strong>; reviewing that much text is more tiring than reviewing code; and agents sometimes ignore the specification. The Thoughtworks radar left SDD in "Assess" in November 2025 for those reasons (<a href="https://www.thoughtworks.com/radar/techniques/spec-driven-development">Thoughtworks Technology Radar</a>).
 </div>
 
-In other words: writing a lot does not guarantee that the AI understands the same thing you do. A twenty-page text can be read two ways; a drawn screen, almost never.
+Writing a lot does not ensure that the AI understands the same thing you do, either. A long document can be read several ways, and a drawn screen leaves much less room for that. That is why mockups weigh so much in how we work.
 
 <h2 id="bitdesal" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">04</span>
@@ -119,7 +119,7 @@ In other words: writing a lot does not guarantee that the AI understands the sam
 We work this way every day. Because of that, and because we have broad training and experience, we know where AI really saves time and where it can end up ruining a project. Our way of working combines these steps:
 
 <ol class="bf-steps">
-  <li><strong>A short, verifiable specification.</strong> Before programming, every task has in writing what it must do and how we check that it is finished. Just enough, without documents nobody reads.</li>
+  <li><strong>A short, verifiable specification.</strong> Before programming, every task has in writing what it must do and how we check that it is finished. We keep it short so it actually gets read.</li>
   <li><strong>Lots of mockups and visual aids.</strong> We draw the screens and flows and show them to you before writing code. Fixing a mockup takes minutes; fixing a finished app takes days.</li>
   <li><strong>Comparing platforms to generate the code.</strong> We do not marry a single tool: we try the same task with several assistants and models and keep the best result at the most reasonable cost. We explain it with numbers in <a href="/en/blog/coste-modelos-ia-programar/">the cost of AI models for programming</a>.</li>
   <li><strong>Tests and human review, always.</strong> No change reaches your project without automated tests and without a person reading it.</li>
@@ -127,7 +127,7 @@ We work this way every day. Because of that, and because we have broad training 
 
 <div class="bf-idea">
   <p class="bf-idea-label">Key idea</p>
-  <p>The specification says <em>what</em> gets built; the mockup makes sure we all picture the same thing; comparing platforms decides <em>which tools</em> build it best. Human review answers for the result.</p>
+  <p>Each piece covers a gap in the others. The specification fixes what gets built, mockups clear up misunderstandings before any code is written, and comparing platforms tells us which tool does the job best. At the end there is always a person who reviews and answers for the result.</p>
 </div>
 
 The principles behind it are in our [manifesto beyond "vibe coding"](/en/blog/mas-alla-del-vibe-coding/), and a real case of what happens without clear acceptance criteria in [the 8-hour feature](/en/blog/insomnio-agentes-ia-funcion-sencilla/).
@@ -173,7 +173,7 @@ If the answer to the first one is "we ask the AI and adjust it", that is vibe co
   <div class="bf-conclusion-grid">
     <div class="bf-conclusion-title">
       <p class="bf-conclusion-label">Next step</p>
-      <h2 id="conclusion" class="bf-conclusion-heading">Method before speed</h2>
+      <h2 id="conclusion" class="bf-conclusion-heading">How we would approach your project</h2>
     </div>
     <div class="bf-conclusion-body">
       <p>If you have a project in mind, we will show you how we would approach it: specification, first mockups and which platforms we would try. More in <a href="/en/consultoria-software/">software consulting</a>.</p>

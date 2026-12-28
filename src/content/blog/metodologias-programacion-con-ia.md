@@ -56,7 +56,7 @@ Inicialmente había tres niveles, y se definían en función de la capacidad de 
   </div>
 </div>
 
-Con los agentes, la pregunta dejó de ser «cuánto ayuda la IA» y pasó a ser «cómo se organiza el trabajo con ella». En febrero de 2026, Andrej Karpathy, el mismo que acuñó el término *vibe coding*, propuso llamar **ingeniería agéntica** a la forma profesional de hacerlo: las personas casi no escriben código, dirigen y supervisan agentes, y eso exige oficio y disciplina ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). Las metodologías de abajo son distintas maneras de poner en práctica esa idea.
+Con los agentes, el reto pasó a ser cómo organizar el trabajo con la IA. En febrero de 2026, Andrej Karpathy, el mismo que acuñó el término *vibe coding*, propuso llamar **ingeniería agéntica** a la forma profesional de hacerlo: las personas casi no escriben código, dirigen y supervisan agentes, y eso exige oficio y disciplina ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). Las metodologías de abajo son distintas maneras de poner en práctica esa idea.
 
 <h2 id="metodologias" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">02</span>
@@ -103,13 +103,13 @@ Nos quedamos con las seis más citadas. Una buena comparativa de casi todas est�
   <span class="bf-section-title"><span class="bf-section-lead">¿Por qué la especificación</span> <span class="bf-section-accent">no basta sola?</span></span>
 </h2>
 
-El SDD es hoy la apuesta más seria para proyectos profesionales, y es nuestra base. Pero tiene límites conocidos. Birgitta Böckeler, de Thoughtworks, probó Kiro, spec-kit y Tessl y distinguió tres grados: la especificación que se usa para una tarea y se olvida, la que se mantiene junto al código y la que sustituye al código ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
+Para proyectos profesionales, el SDD es hoy lo más sólido y es nuestra base, aunque tiene límites conocidos. Birgitta Böckeler, de Thoughtworks, probó Kiro, spec-kit y Tessl y distinguió tres grados: la especificación que se usa para una tarea y se olvida, la que se mantiene junto al código y la que sustituye al código ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
 
 <div class="bf-highlight">
   Sus conclusiones: para un error pequeño, una herramienta generó <strong>cuatro historias de usuario con 16 criterios de aceptación</strong>; revisar tanto texto cansa más que revisar código; y los agentes a veces ignoran la especificación. El radar de Thoughtworks dejó el SDD en «evaluar» en noviembre de 2025 por esos motivos (<a href="https://www.thoughtworks.com/radar/techniques/spec-driven-development">Thoughtworks Technology Radar</a>).
 </div>
 
-Es decir: escribir mucho no garantiza que la IA entienda lo mismo que vosotros. Un texto de veinte páginas puede tener dos lecturas; una pantalla dibujada, casi nunca.
+Escribir mucho tampoco asegura que la IA entienda lo mismo que vosotros. Un documento largo admite varias lecturas, y una pantalla dibujada deja mucho menos margen. Por eso los mockups pesan tanto en nuestra forma de trabajar.
 
 <h2 id="bitdesal" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">04</span>
@@ -119,7 +119,7 @@ Es decir: escribir mucho no garantiza que la IA entienda lo mismo que vosotros. 
 Nosotros trabajamos así a diario. Por eso, y porque tenemos una formación y experiencia amplias, sabemos dónde la IA ahorra tiempo de verdad y dónde puede acabar estropeando un proyecto. Nuestra forma de trabajar combina tres cosas:
 
 <ol class="bf-steps">
-  <li><strong>Especificación corta y verificable.</strong> Antes de programar, cada tarea tiene por escrito qué debe hacer y cómo comprobamos que está terminada. Lo justo, sin documentos que nadie lee.</li>
+  <li><strong>Especificación corta y verificable.</strong> Antes de programar, cada tarea tiene por escrito qué debe hacer y cómo comprobamos que está terminada. La mantenemos corta para que de verdad se lea.</li>
   <li><strong>Muchos mockups y ayuda visual.</strong> Dibujamos las pantallas y los flujos y os los enseñamos antes de escribir código. Corregir un mockup cuesta minutos; corregir una aplicación hecha, días.</li>
   <li><strong>Comparar plataformas para generar el código.</strong> No nos casamos con una sola herramienta: probamos la misma tarea con varios asistentes y modelos y nos quedamos con el mejor resultado y el coste más razonable. Lo contamos con números en <a href="/blog/coste-modelos-ia-programar/">el coste de los modelos de IA para programar</a>.</li>
   <li><strong>Pruebas y revisión humana siempre.</strong> Ningún cambio llega a vuestro proyecto sin pruebas automáticas y sin que una persona lo lea.</li>
@@ -127,7 +127,7 @@ Nosotros trabajamos así a diario. Por eso, y porque tenemos una formación y ex
 
 <div class="bf-idea">
   <p class="bf-idea-label">Idea clave</p>
-  <p>La especificación dice <em>qué</em> se construye; el mockup asegura que todos imaginamos lo mismo; comparar plataformas decide <em>con qué</em> se construye mejor. La revisión humana responde del resultado.</p>
+  <p>Cada pieza cubre un hueco de las demás. La especificación fija qué se construye, los mockups evitan malentendidos antes de programar y comparar plataformas nos dice con qué herramienta sale mejor. Al final siempre hay una persona que revisa y responde del resultado.</p>
 </div>
 
 Los principios que hay detrás están en nuestro [manifiesto más allá del «vibe coding»](/blog/mas-alla-del-vibe-coding/), y un caso real de lo que pasa sin criterios de aceptación claros, en [la función de 8 horas](/blog/insomnio-agentes-ia-funcion-sencilla/).
@@ -173,7 +173,7 @@ Si la respuesta a la primera es «se lo pedimos a la IA y lo ajustamos», es vib
   <div class="bf-conclusion-grid">
     <div class="bf-conclusion-title">
       <p class="bf-conclusion-label">Siguiente paso</p>
-      <h2 id="conclusion" class="bf-conclusion-heading">Método antes que velocidad</h2>
+      <h2 id="conclusion" class="bf-conclusion-heading">Cómo plantearíamos vuestro proyecto</h2>
     </div>
     <div class="bf-conclusion-body">
       <p>Si tenéis un proyecto en mente, os enseñamos cómo lo plantearíamos: especificación, primeros mockups y qué plataformas probaríamos. Más información en <a href="/consultoria-software/">consultoría de software</a>.</p>

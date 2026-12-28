@@ -56,7 +56,7 @@ Inicialment hi havia tres nivells, i es definien en funció de la capacitat d'as
   </div>
 </div>
 
-Amb els agents, la pregunta va deixar de ser «quant ajuda la IA» i va passar a ser «com s'organitza el treball amb ella». El febrer de 2026, Andrej Karpathy, el mateix que va encunyar el terme *vibe coding*, va proposar anomenar **enginyeria agèntica** la manera professional de fer-ho: les persones quasi no escriuen codi, dirigixen i supervisen agents, i això exigix ofici i disciplina ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). Les metodologies de baix són maneres diferents de posar en pràctica eixa idea.
+Amb els agents, el repte va passar a ser com organitzar el treball amb la IA. El febrer de 2026, Andrej Karpathy, el mateix que va encunyar el terme *vibe coding*, va proposar anomenar **enginyeria agèntica** la manera professional de fer-ho: les persones quasi no escriuen codi, dirigixen i supervisen agents, i això exigix ofici i disciplina ([The New Stack](https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/)). Les metodologies de baix són maneres diferents de posar en pràctica eixa idea.
 
 <h2 id="metodologies" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">02</span>
@@ -103,13 +103,13 @@ Ens quedem amb les sis més citades. Una bona comparativa de quasi totes està e
   <span class="bf-section-title"><span class="bf-section-lead">Per què l'especificació</span> <span class="bf-section-accent">no és suficient sola?</span></span>
 </h2>
 
-L'SDD és hui l'aposta més seriosa per a projectes professionals, i és la nostra base. Però té límits coneguts. Birgitta Böckeler, de Thoughtworks, va provar Kiro, spec-kit i Tessl i va distingir tres graus: l'especificació que s'usa per a una tasca i s'oblida, la que es manté junt al codi i la que substituïx el codi ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
+Per a projectes professionals, l'SDD és hui el més sòlid i és la nostra base, encara que té límits coneguts. Birgitta Böckeler, de Thoughtworks, va provar Kiro, spec-kit i Tessl i va distingir tres graus: l'especificació que s'usa per a una tasca i s'oblida, la que es manté junt al codi i la que substituïx el codi ([martinfowler.com](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)).
 
 <div class="bf-highlight">
   Les seues conclusions: per a un error xicotet, una eina va generar <strong>quatre històries d'usuari amb 16 criteris d'acceptació</strong>; revisar tant de text cansa més que revisar codi; i els agents de vegades ignoren l'especificació. El radar de Thoughtworks va deixar l'SDD en «avaluar» el novembre de 2025 per eixos motius (<a href="https://www.thoughtworks.com/radar/techniques/spec-driven-development">Thoughtworks Technology Radar</a>).
 </div>
 
-És a dir: escriure molt no garantix que la IA entenga el mateix que vosaltres. Un text de vint pàgines pot tindre dues lectures; una pantalla dibuixada, quasi mai.
+Escriure molt tampoc assegura que la IA entenga el mateix que vosaltres. Un document llarg admet diverses lectures, i una pantalla dibuixada deixa molt menys marge. Per això les maquetes pesen tant en la nostra manera de treballar.
 
 <h2 id="bitdesal" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">04</span>
@@ -119,7 +119,7 @@ L'SDD és hui l'aposta més seriosa per a projectes professionals, i és la nost
 Nosaltres treballem així cada dia. Per això, i perquè tenim una formació i una experiència àmplies, sabem on la IA estalvia temps de veritat i on pot acabar fent malbé un projecte. La nostra manera de treballar combina estos passos:
 
 <ol class="bf-steps">
-  <li><strong>Especificació curta i verificable.</strong> Abans de programar, cada tasca té per escrit què ha de fer i com comprovem que està acabada. Allò just, sense documents que ningú llig.</li>
+  <li><strong>Especificació curta i verificable.</strong> Abans de programar, cada tasca té per escrit què ha de fer i com comprovem que està acabada. La mantenim curta perquè es llija de veritat.</li>
   <li><strong>Moltes maquetes i ajuda visual.</strong> Dibuixem les pantalles i els fluxos i vos els ensenyem abans d'escriure codi. Corregir una maqueta costa minuts; corregir una aplicació feta, dies.</li>
   <li><strong>Comparar plataformes per a generar el codi.</strong> No ens casem amb una sola eina: provem la mateixa tasca amb diversos assistents i models i ens quedem amb el millor resultat i el cost més raonable. Ho contem amb números en <a href="/va/blog/coste-modelos-ia-programar/">el cost dels models d'IA per a programar</a>.</li>
   <li><strong>Proves i revisió humana sempre.</strong> Cap canvi arriba al vostre projecte sense proves automàtiques i sense que una persona el llija.</li>
@@ -127,7 +127,7 @@ Nosaltres treballem així cada dia. Per això, i perquè tenim una formació i u
 
 <div class="bf-idea">
   <p class="bf-idea-label">Idea clau</p>
-  <p>L'especificació diu <em>què</em> es construïx; la maqueta assegura que tots imaginem el mateix; comparar plataformes decidix <em>amb quines eines</em> es construïx millor. La revisió humana respon del resultat.</p>
+  <p>Cada peça cobrix un buit de les altres. L'especificació fixa què es construïx, les maquetes eviten malentesos abans de programar i comparar plataformes ens diu amb quina eina ix millor. Al final sempre hi ha una persona que revisa i respon del resultat.</p>
 </div>
 
 Els principis que hi ha darrere estan en el nostre [manifest més enllà del «vibe coding»](/va/blog/mas-alla-del-vibe-coding/), i un cas real del que passa sense criteris d'acceptació clars, en [la funció de 8 hores](/va/blog/insomnio-agentes-ia-funcion-sencilla/).
@@ -173,7 +173,7 @@ Si la resposta a la primera és «li ho demanem a la IA i ho ajustem», és vibe
   <div class="bf-conclusion-grid">
     <div class="bf-conclusion-title">
       <p class="bf-conclusion-label">Següent pas</p>
-      <h2 id="conclusio" class="bf-conclusion-heading">Mètode abans que velocitat</h2>
+      <h2 id="conclusio" class="bf-conclusion-heading">Com plantejaríem el vostre projecte</h2>
     </div>
     <div class="bf-conclusion-body">
       <p>Si teniu un projecte en ment, vos ensenyem com el plantejaríem: especificació, primeres maquetes i quines plataformes provaríem. Més informació en <a href="/va/consultoria-software/">consultoria de programari</a>.</p>
