@@ -27,7 +27,7 @@ faq:
 
 Nosotros trabajamos así a diario. Por eso, y porque tenemos una formación y experiencia amplias, sabemos dónde la IA ahorra tiempo de verdad y dónde puede acabar estropeando un proyecto.
 
-<blockquote class="bf-pullquote">La IA escribe deprisa. Lo que decide si el proyecto sale bien sigue siendo lo que no se ve: entender el problema, revisar y probar.</blockquote>
+<blockquote class="bf-pullquote">La IA escribe deprisa y puede generar algo que parezca más o menos aceptable en minutos. Pero lo importante está debajo: tal y como en un edificio lo importante no es el exterior solamente sino la estructura, en el software es igual; es tan o más importante lo que no se ve que la fachada exterior.</blockquote>
 
 <h2 id="que-es" class="bf-section-heading">
   <span class="bf-section-num" aria-hidden="true">01</span>
