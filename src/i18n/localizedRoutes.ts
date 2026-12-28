@@ -32,7 +32,7 @@ const ES_ONLY_BLOG_SLUGS = new Set<string>([
 	'verifactu-instaladores',
 	'partes-de-trabajo-digitales',
 	'consultor-android-externo-o-contratar',
-	'desarrollo-software-con-ia-empresas',
+	'metodologias-programacion-con-ia',
 	'auditoria-codigo-app',
 ]);
 
