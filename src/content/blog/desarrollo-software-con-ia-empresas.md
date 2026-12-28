@@ -23,7 +23,7 @@ faq:
     a: 'Debe quedar claro en el contrato: el código, los repositorios y las cuentas tienen que estar a nombre de vuestra empresa. Así podéis cambiar de proveedor sin empezar de cero.'
 ---
 
-**El desarrollo de software con IA** es programar con ayuda de asistentes y agentes que escriben borradores de código, pruebas y documentación. Para vuestra empresa, eso puede significar plazos más cortos. Pero solo si alguien con experiencia decide qué se construye, revisa lo que propone la máquina y responde del resultado.
+**El desarrollo de software asistido por IA** es programar con ayuda de asistentes y agentes que escriben código, pruebas y documentación. Para vuestra empresa, eso suele significar plazos más cortos. Pero solo si alguien con experiencia decide cómo se construye, revisa lo que propone la IA y responde del resultado.
 
 Nosotros trabajamos así a diario. Por eso sabemos dónde ahorra tiempo de verdad y dónde es donde más se puede estropear un proyecto.
 
